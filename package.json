@@ -1,0 +1,49 @@
+{
+  "name": "cotify-sv",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "api": "tsx server/index.ts",
+    "pdf": "tsx pdf-service/index.ts",
+    "mobile": "npm --prefix mobile start",
+    "android": "npm --prefix mobile run android",
+    "web": "npm --prefix mobile run web",
+    "test": "tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit && npm --prefix mobile run typecheck",
+    "check": "npm test && npm run typecheck && npm --prefix mobile run lint",
+    "test:ui": "node scripts/visual-check.mjs",
+    "test:offline": "node scripts/offline-check.mjs",
+    "format": "prettier --write \"{server,pdf-service,shared,tests}/**/*.ts\" \"mobile/src/**/*.{ts,tsx}\" \"scripts/*.mjs\"",
+    "assets:brand": "node scripts/brand-assets.mjs",
+    "test:local": "node scripts/local-audit.mjs",
+    "backup:local": "node scripts/backup-local.mjs"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pdfkit": "^0.17.2",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.5",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/node": "^24.10.1",
+    "@types/pdfkit": "^0.17.3",
+    "playwright": "^1.65.1",
+    "prettier": "^3.10.1",
+    "sharp": "^0.35.5",
+    "tsx": "^4.20.6",
+    "typescript": "^6.0.3"
+  }
+}
