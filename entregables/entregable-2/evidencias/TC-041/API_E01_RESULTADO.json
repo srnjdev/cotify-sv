@@ -1,0 +1,50 @@
+{
+  "quotes": [
+    {
+      "id": "b2ff3099-51d5-4a8f-a2d1-1cc510b9752e",
+      "code": "COT-2026-84E1E98A",
+      "client": "Cliente QA",
+      "title": "Conflicto Local",
+      "phone": "",
+      "description": "",
+      "status": "Borrador",
+      "items": [
+        {
+          "id": "84b4133b-10da-4ea7-8923-97c6274ac9d0",
+          "name": "Cable Conflicto",
+          "kind": "material",
+          "quantity": 1,
+          "unit": "ud",
+          "costCents": 1200,
+          "saleCents": 1500
+        }
+      ],
+      "updatedAt": "2026-11-28T01:23:27.795Z",
+      "revision": 1,
+      "synced": true
+    },
+    {
+      "id": "891189ff-fb8f-4d92-9f7b-2bb9ad89626c",
+      "code": "COT-2026-5EE1BE9C",
+      "client": "Cliente QA",
+      "title": "Conflicto Remoto",
+      "phone": "",
+      "description": "",
+      "status": "Borrador",
+      "items": [
+        {
+          "id": "84b4133b-10da-4ea7-8923-97c6274ac9d0",
+          "name": "Cable Conflicto",
+          "kind": "material",
+          "quantity": 1,
+          "unit": "ud",
+          "costCents": 1200,
+          "saleCents": 1500
+        }
+      ],
+      "updatedAt": "2026-11-28T01:23:27.496Z",
+      "revision": 4,
+      "synced": true
+    }
+  ]
+}

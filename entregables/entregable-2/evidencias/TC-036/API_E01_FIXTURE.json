@@ -1,0 +1,51 @@
+{
+  "email": "e2-listado-1795829970@cotify.test",
+  "quotes": [
+    {
+      "id": "b7ad8903-8fbf-44e4-9e4a-61eaf43de333",
+      "code": "COT-2026-0250C861",
+      "client": "Carlos",
+      "title": "Mantenimiento",
+      "phone": "",
+      "description": "",
+      "status": "Borrador",
+      "items": [
+        {
+          "id": "81434747-3617-4eda-a381-e15e5e562fa6",
+          "name": "Insumo QA",
+          "kind": "material",
+          "quantity": 1,
+          "unit": "ud",
+          "costCents": 25,
+          "saleCents": 50
+        }
+      ],
+      "updatedAt": "2026-11-28T01:39:30.396Z",
+      "revision": 1,
+      "synced": true
+    },
+    {
+      "id": "31dffc62-af61-4742-b585-e90c9c1df8a9",
+      "code": "COT-2026-9955F7BF",
+      "client": "María",
+      "title": "Instalación",
+      "phone": "",
+      "description": "",
+      "status": "Emitida",
+      "items": [
+        {
+          "id": "8a6d40e2-1376-4545-961c-dd4f72e6e074",
+          "name": "Insumo QA",
+          "kind": "material",
+          "quantity": 1,
+          "unit": "ud",
+          "costCents": 25,
+          "saleCents": 50
+        }
+      ],
+      "updatedAt": "2026-11-28T01:39:30.396Z",
+      "revision": 1,
+      "synced": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "quotes": [
+    {
+      "id": "c569442e-0423-4bdb-bbf6-bcca3704e4e4",
+      "code": "COT-2026-C9CF34C4",
+      "client": "Segundo cliente",
+      "title": "Autosave B",
+      "phone": "",
+      "description": "",
+      "status": "Borrador",
+      "items": [],
+      "updatedAt": "2026-11-28T01:02:20.486Z",
+      "revision": 1,
+      "synced": true
+    },
+    {
+      "id": "196d6d01-f234-4056-8cd2-bde7c024c1da",
+      "code": "COT-2026-78EC4739",
+      "client": "Cliente QA",
+      "title": "Autosave A",
+      "phone": "",
+      "description": "",
+      "status": "Borrador",
+      "items": [
+        {
+          "id": "bc8d4f3f-4721-494c-80d4-e8a9de35e4ca",
+          "name": "Cable autosave",
+          "kind": "material",
+          "quantity": 1,
+          "unit": "ud",
+          "costCents": 1200,
+          "saleCents": 1500
+        }
+      ],
+      "updatedAt": "2026-11-28T01:01:35.430Z",
+      "revision": 2,
+      "synced": true
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "891189ff-fb8f-4d92-9f7b-2bb9ad89626c",
+  "code": "COT-2026-5EE1BE9C",
+  "client": "Cliente QA",
+  "title": "Conflicto Base",
+  "phone": "",
+  "description": "",
+  "status": "Borrador",
+  "items": [
+    {
+      "id": "84b4133b-10da-4ea7-8923-97c6274ac9d0",
+      "name": "Cable Conflicto",
+      "kind": "material",
+      "quantity": 1,
+      "unit": "ud",
+      "costCents": 1200,
+      "saleCents": 1500
+    }
+  ],
+  "updatedAt": "2026-11-28T01:22:59.097Z",
+  "revision": 3,
+  "synced": true
+}

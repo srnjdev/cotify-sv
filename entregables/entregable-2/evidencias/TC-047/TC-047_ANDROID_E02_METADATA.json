@@ -1,0 +1,16 @@
+{
+  "case": "TC-047",
+  "attempt": "E02, complemento de E01 de pestañas; no reemplaza la evidencia anterior",
+  "recordedAt": "2026-11-28T11:35:00-06:00",
+  "method": "am force-stop; screenrecord; am start -W; extracción de fotogramas sin alteración visual",
+  "videoSha256": "90acd8b9f6c771283f7eb6e8bfcd1ef0e945b102e9891df2d4c87b1dfafdecce",
+  "activityLaunch": "Starting: Intent { cmp=sv.cotify.app/.MainActivity }\nStatus: ok\nLaunchState: COLD\nActivity: sv.cotify.app/.MainActivity\nTotalTime: 476\nWaitTime: 479\nComplete",
+  "packageVersion": [
+    "versionCode=1 minSdk=24 targetSdk=36",
+    "versionName=1.0.0"
+  ],
+  "note": "Solo se graba el arranque; no se atribuye una nueva ejecución de las pestañas ni revisión humana.",
+  "selectedFrame": "TC-047_ANDROID_E02_SPLASH.png; extraído aproximadamente en 1.25 s del video",
+  "focusedVideo": "TC-047_ANDROID_E02_SPLASH_FOCO.mp4: recorte desde 1 s; el video original se conserva íntegro",
+  "visualReview": "Codex, 2026-11-28: logo C visible en splash y transición posterior a acceso. Pantallas iniciales de la app anterior pertenecen al fondo del sistema, antes de iniciar Cotify."
+}

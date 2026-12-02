@@ -1,0 +1,107 @@
+{
+  "monthUTC": "2026-11",
+  "quotes": [
+    {
+      "id": "71dff1ca-be9a-43e0-8f47-a723701d2ce5",
+      "code": "COT-2026-07DF76CE",
+      "client": "Cliente API QA",
+      "title": "D",
+      "phone": "",
+      "description": "",
+      "status": "Emitida",
+      "items": [
+        {
+          "id": "b114a92e-8e6f-4ffb-9075-4994bba44c85",
+          "name": "Insumo QA",
+          "kind": "material",
+          "quantity": 1,
+          "unit": "ud",
+          "costCents": 10000,
+          "saleCents": 32500
+        }
+      ],
+      "updatedAt": "2026-10-15T01:41:27.080703Z",
+      "revision": 1,
+      "synced": true
+    },
+    {
+      "id": "3cd4c8fd-8a5c-4875-b5fa-229f205bcac0",
+      "code": "COT-2026-41BDCC20",
+      "client": "Cliente API QA",
+      "title": "C",
+      "phone": "",
+      "description": "",
+      "status": "Borrador",
+      "items": [
+        {
+          "id": "2a231733-f467-41f3-ba4f-6e0be573e432",
+          "name": "Insumo QA",
+          "kind": "material",
+          "quantity": 1,
+          "unit": "ud",
+          "costCents": 10000,
+          "saleCents": 18000
+        }
+      ],
+      "updatedAt": "2026-11-28T01:41:27.080Z",
+      "revision": 1,
+      "synced": true
+    },
+    {
+      "id": "6233ba87-a1bb-40b7-bcbc-3d2f95ac1eb5",
+      "code": "COT-2026-317EAA90",
+      "client": "Cliente API QA",
+      "title": "B",
+      "phone": "",
+      "description": "",
+      "status": "Emitida",
+      "items": [
+        {
+          "id": "6847024a-0251-4992-99cb-944ddc8ff369",
+          "name": "Insumo QA",
+          "kind": "material",
+          "quantity": 1,
+          "unit": "ud",
+          "costCents": 10000,
+          "saleCents": 21500
+        }
+      ],
+      "updatedAt": "2026-11-28T01:41:27.080Z",
+      "revision": 1,
+      "synced": true
+    },
+    {
+      "id": "289af1c7-6fa4-42de-be99-2e992f5b1d8c",
+      "code": "COT-2026-4A028F90",
+      "client": "Cliente API QA",
+      "title": "A",
+      "phone": "",
+      "description": "",
+      "status": "Emitida",
+      "items": [
+        {
+          "id": "fe9ac449-cc9e-42a4-9606-bf2a632a7df5",
+          "name": "Insumo QA",
+          "kind": "material",
+          "quantity": 1,
+          "unit": "ud",
+          "costCents": 20000,
+          "saleCents": 42500
+        }
+      ],
+      "updatedAt": "2026-11-28T01:41:27.080Z",
+      "revision": 1,
+      "synced": true
+    }
+  ],
+  "dashboard": {
+    "cost": 30000,
+    "profit": 34000,
+    "final": 64000,
+    "growth": 96.92307692307692
+  },
+  "fixturePreviousMonth": {
+    "id": "71dff1ca-be9a-43e0-8f47-a723701d2ce5",
+    "updatedAt": "2026-10-15T01:41:27.080703Z"
+  }
+}

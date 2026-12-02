@@ -1,0 +1,32 @@
+{
+  "fechaRevision": "2026-11-28",
+  "counts": {
+    "Aprobado": 50
+  },
+  "matrixMatchesCases": true,
+  "relativeEvidenceLinks": 50,
+  "pdfUpdated": true,
+  "splashOriginalAndFrame": true,
+  "automatedTestsPassed": 23,
+  "typecheck": "Aprobado",
+  "lint": "Aprobado",
+  "reviewer": "Codex / revisión técnica, sin atribuir revisión humana a integrantes",
+  "openDefects": [
+    {
+      "id": "DEF-001",
+      "severity": "Baja",
+      "priority": "P3",
+      "status": "Abierto"
+    }
+  ],
+  "localPackage": "Preparado para subir a Drive por Sergio",
+  "teacherSharing": "No realizado, a cargo de Sergio",
+  "exclusions": [
+    "sesion.local.json",
+    "tokens",
+    "bases de datos",
+    "scripts auxiliares",
+    "backups",
+    "dependencias"
+  ]
+}

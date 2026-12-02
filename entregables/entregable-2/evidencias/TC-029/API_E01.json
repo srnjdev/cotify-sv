@@ -1,0 +1,38 @@
+{
+  "method": "POST",
+  "path": "/sync",
+  "request": {
+    "changes": [
+      {
+        "id": "ba1e73a5-4eea-4cae-a1cd-f900d6d5959e",
+        "code": "",
+        "client": "Cliente API QA",
+        "title": "TC-029",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "982f4d2b-6da1-4e30-b495-210dc0f28abf",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 100.1,
+            "saleCents": 100.1
+          }
+        ],
+        "updatedAt": "2026-11-27T23:40:18.707598Z",
+        "revision": 0
+      }
+    ]
+  },
+  "http": 400,
+  "response": {
+    "error": "Revisa los datos ingresados.",
+    "details": [
+      "Invalid input: expected int, received number",
+      "Invalid input: expected int, received number"
+    ]
+  }
+}

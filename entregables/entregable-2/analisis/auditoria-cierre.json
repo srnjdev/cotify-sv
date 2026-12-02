@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "Aprobado": 50
+  },
+  "casesWithoutActualEvidence": [],
+  "technicalReview": "Codex,2026-11-28",
+  "humanReview": "No atribuida a los integrantes",
+  "teacherSharing": "A cargo de Sergio, pendiente de subida y verificación",
+  "openDefects": {
+    "Baja": 1,
+    "Crítica": 0,
+    "Alta": 0
+  },
+  "scope": "Android emulado + backend local; sin navegador ni teléfono físico"
+}

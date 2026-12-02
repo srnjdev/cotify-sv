@@ -1,0 +1,26 @@
+{
+  "records": 1,
+  "quote": {
+    "id": "2dbbd4e9-0615-4a4c-8418-e3ef042d0f2e",
+    "code": "COT-2026-0A5620C1",
+    "client": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "title": "TC-012",
+    "phone": "",
+    "description": "",
+    "status": "Borrador",
+    "items": [
+      {
+        "id": "32e04334-8210-43f3-afa4-80b521a2258c",
+        "name": "Insumo QA",
+        "kind": "material",
+        "quantity": 1,
+        "unit": "ud",
+        "costCents": 25,
+        "saleCents": 50
+      }
+    ],
+    "updatedAt": "2026-11-27T23:40:18.690Z",
+    "revision": 1,
+    "synced": true
+  }
+}

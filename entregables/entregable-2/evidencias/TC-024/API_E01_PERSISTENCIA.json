@@ -1,0 +1,26 @@
+{
+  "records": 1,
+  "quote": {
+    "id": "7ec1afea-e806-41e1-a293-f9c3aab7be9e",
+    "code": "COT-2026-EFD9ED33",
+    "client": "Cliente API QA",
+    "title": "TC-024",
+    "phone": "",
+    "description": "",
+    "status": "Borrador",
+    "items": [
+      {
+        "id": "bfc943ac-9591-4344-a725-057557a10c0f",
+        "name": "Insumo QA",
+        "kind": "material",
+        "quantity": 0.58,
+        "unit": "ud",
+        "costCents": 25,
+        "saleCents": 50
+      }
+    ],
+    "updatedAt": "2026-11-27T23:40:18.697Z",
+    "revision": 1,
+    "synced": true
+  }
+}

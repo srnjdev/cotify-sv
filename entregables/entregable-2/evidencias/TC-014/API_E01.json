@@ -1,0 +1,44 @@
+{
+  "http": 200,
+  "quote": {
+    "id": "da6d7730-f9b4-4902-bc08-dd8629b8a4b2",
+    "code": "COT-2026-AF4395AB",
+    "client": "Cliente Referencia",
+    "title": "Ejemplo E1 189",
+    "phone": "",
+    "description": "",
+    "status": "Emitida",
+    "items": [
+      {
+        "id": "cac03ce6-07b1-4c40-88a0-c0dfef5d8b58",
+        "name": "Cable",
+        "kind": "material",
+        "quantity": 20,
+        "unit": "ud",
+        "costCents": 125,
+        "saleCents": 175
+      },
+      {
+        "id": "31cd4052-0ccd-4496-ae8e-9dba9b8b4225",
+        "name": "Breaker",
+        "kind": "material",
+        "quantity": 2,
+        "unit": "ud",
+        "costCents": 1200,
+        "saleCents": 1700
+      },
+      {
+        "id": "0bf32a11-dce1-4d94-a625-5d33cb54c7f0",
+        "name": "Mano de obra",
+        "kind": "labor",
+        "quantity": 1,
+        "unit": "servicio",
+        "costCents": 0,
+        "saleCents": 12000
+      }
+    ],
+    "updatedAt": "2026-11-27T23:45:53.762Z",
+    "revision": 5,
+    "synced": true
+  }
+}

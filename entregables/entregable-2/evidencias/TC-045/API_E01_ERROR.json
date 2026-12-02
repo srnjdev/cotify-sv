@@ -1,0 +1,6 @@
+{
+  "http": 503,
+  "response": {
+    "error": "El servicio PDF no está disponible. Intenta de nuevo."
+  }
+}

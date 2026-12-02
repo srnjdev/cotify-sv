@@ -1,0 +1,8 @@
+{
+  "requestAs": "QA B",
+  "path": "/quotes/6eca59ed-f7b0-40c1-bc93-405e79d52638/pdf",
+  "http": 404,
+  "response": {
+    "error": "Cotización no encontrada."
+  }
+}

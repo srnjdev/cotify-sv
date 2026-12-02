@@ -1,0 +1,37 @@
+{
+  "method": "POST",
+  "path": "/sync",
+  "request": {
+    "changes": [
+      {
+        "id": "00de0f99-a3b5-459e-8506-2510a8ba10c5",
+        "code": "",
+        "client": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+        "title": "TC-013",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "4247aa86-68b7-4b98-a10f-8c7a20882994",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 25,
+            "saleCents": 50
+          }
+        ],
+        "updatedAt": "2026-11-27T23:40:18.692823Z",
+        "revision": 0
+      }
+    ]
+  },
+  "http": 400,
+  "response": {
+    "error": "Revisa los datos ingresados.",
+    "details": [
+      "Too big: expected string to have <=200 characters"
+    ]
+  }
+}

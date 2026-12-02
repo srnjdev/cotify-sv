@@ -1,0 +1,37 @@
+{
+  "method": "POST",
+  "path": "/sync",
+  "request": {
+    "changes": [
+      {
+        "id": "5a1fa8cf-d9d1-433d-8c18-b9554e759a28",
+        "code": "",
+        "client": "Cliente API QA",
+        "title": "TC-050",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "f48f2a34-20c9-4438-b478-7d8731b14148",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1000.000001,
+            "unit": "ud",
+            "costCents": 1000000000,
+            "saleCents": 1000000000
+          }
+        ],
+        "updatedAt": "2026-11-27T23:40:18.715257Z",
+        "revision": 0
+      }
+    ]
+  },
+  "http": 400,
+  "response": {
+    "error": "Revisa los datos ingresados.",
+    "details": [
+      "El importe por ítem supera el límite permitido."
+    ]
+  }
+}

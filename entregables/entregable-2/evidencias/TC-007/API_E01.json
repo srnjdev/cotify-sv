@@ -1,0 +1,97 @@
+{
+  "method": "POST",
+  "path": "/sync",
+  "request": {
+    "changes": [
+      {
+        "id": "6eca59ed-f7b0-40c1-bc93-405e79d52638",
+        "code": "",
+        "client": "Cliente API QA",
+        "title": "PDF privado",
+        "phone": "",
+        "description": "",
+        "status": "Emitida",
+        "items": [
+          {
+            "id": "edbaed7b-c80e-4d26-bb89-8cbdc06dc9b6",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 25,
+            "saleCents": 50
+          }
+        ],
+        "updatedAt": "2026-11-27T23:40:18.666316Z",
+        "revision": 0
+      }
+    ]
+  },
+  "http": 200,
+  "response": {
+    "accepted": [
+      {
+        "id": "6eca59ed-f7b0-40c1-bc93-405e79d52638",
+        "code": "COT-2026-ACB0634D",
+        "client": "Cliente API QA",
+        "title": "PDF privado",
+        "phone": "",
+        "description": "",
+        "status": "Emitida",
+        "items": [
+          {
+            "id": "edbaed7b-c80e-4d26-bb89-8cbdc06dc9b6",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 25,
+            "saleCents": 50
+          }
+        ],
+        "updatedAt": "2026-11-27T23:40:18.668Z",
+        "revision": 1,
+        "synced": true
+      }
+    ],
+    "conflicts": [],
+    "quotes": [
+      {
+        "id": "6eca59ed-f7b0-40c1-bc93-405e79d52638",
+        "code": "COT-2026-ACB0634D",
+        "client": "Cliente API QA",
+        "title": "PDF privado",
+        "phone": "",
+        "description": "",
+        "status": "Emitida",
+        "items": [
+          {
+            "id": "edbaed7b-c80e-4d26-bb89-8cbdc06dc9b6",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 25,
+            "saleCents": 50
+          }
+        ],
+        "updatedAt": "2026-11-27T23:40:18.668Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "34fe3966-2a5d-4f3c-b559-ba6840a63314",
+        "code": "COT-2026-178834EA",
+        "client": "Cliente QA",
+        "title": "Trabajo A",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [],
+        "updatedAt": "2026-11-27T23:40:18.667Z",
+        "revision": 1,
+        "synced": true
+      }
+    ]
+  }
+}

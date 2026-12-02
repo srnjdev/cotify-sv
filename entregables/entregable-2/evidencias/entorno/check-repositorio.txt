@@ -1,0 +1,37 @@
+
+> cotify-sv@1.0.0 check
+> npm test && npm run typecheck && npm --prefix mobile run lint
+
+
+> cotify-sv@1.0.0 test
+> tsx --test tests/*.test.ts
+
+✔ complete API flow: auth, isolation, sync, conflicts, PDF, password revocation (1426.358209ms)
+✔ Figma example totals are exact integer cents (0.596708ms)
+✔ fractional quantity rounds extended line once (0.08025ms)
+✔ labor acquisition cost is subtracted from profit (0.061625ms)
+✔ sync retains edits made while request was in flight (0.107ms)
+✔ conflicts preserve remote and create a distinct local draft (0.070042ms)
+✔ canonical quote comparison ignores object key insertion order (0.150125ms)
+✔ decimal quantities round half a cent consistently in all financial totals (0.159166ms)
+✔ edits made during a pull retain their base revision to detect remote conflicts (0.053208ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1723.075916
+
+> cotify-sv@1.0.0 typecheck
+> tsc --noEmit && npm --prefix mobile run typecheck
+
+
+> cotify-mobile@1.0.0 typecheck
+> tsc --noEmit
+
+
+> cotify-mobile@1.0.0 lint
+> expo lint
+

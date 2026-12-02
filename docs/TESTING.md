@@ -1,8 +1,8 @@
-# Guía para la próxima sesión de testing
+# Testing y evidencias de Cotify SV
 
 ## Alcance y estado
 
-Criterio de aceptación actual: funcionamiento local de Android, API y servicio PDF en la computadora. Esta guía deja preparada la siguiente ronda formal; **no registra una nueva ejecución de pruebas durante el guardado/documentación**.
+Criterio de aceptación actual: funcionamiento local de Android, API y servicio PDF en la computadora. El [Entregable 2](../entregables/entregable-2/README.md) contiene50 casos ejecutados y aprobados según sus criterios funcionales, revisión técnica del28/11/2026 y DEF-001 visual Baja/P3 abierto. La suite actual del repositorio tiene23 pruebas automatizadas aprobadas; tipos y lint correctos.
 
 En las revisiones anteriores se ejecutaron nueve pruebas automatizadas de dominio/integración, TypeScript, lint, recorridos de interfaz/offline y la auditoría local. Después se añadió el menú con íconos, se verificaron sus cuatro pestañas y se recompiló Android. Esas observaciones son antecedentes, no sustituyen repetir la suite sobre el próximo commit bajo prueba.
 
@@ -31,9 +31,9 @@ No limpiar la base completa ni borrar datos del emulador como paso automático. 
 
 Los recorridos Playwright usan `http://localhost:8081` y la API en 3001. Las capturas/errores y documentos se almacenan en `output/qa/`. El bloqueo de `/sync` es una simulación específica; agregar también una prueba manual de pérdida real de conectividad del dispositivo.
 
-## Matriz manual pendiente
+## Catálogo adicional de regresión
 
-Todos los casos de esta tabla quedan **por ejecutar** en la próxima ronda.
+Esta tabla conserva un catálogo preliminar más amplio que la matriz TC-001 a TC-050. Es un backlog de regresión adicional, no el registro de ejecución del entregable2. Consultar la matriz formal para saber qué se ejecutó; no se marcan automáticamente como probados los casos OPS o escenarios adicionales de esta lista.
 
 | ID       | Caso                                                         | Resultado esperado                                               |
 | -------- | ------------------------------------------------------------ | ---------------------------------------------------------------- |
@@ -68,4 +68,4 @@ Todos los casos de esta tabla quedan **por ejecutar** en la próxima ronda.
 
 Por caso registrar: ID, commit, dispositivo, precondiciones, pasos, datos de prueba, esperado, obtenido, resultado y evidencia. Para un fallo incluir captura/video y errores de terminal, sin tokens ni secretos. Clasificar por bloqueo del flujo, pérdida de datos, importes incorrectos o defecto visual. Tras corregir, repetir el caso fallido y los recorridos afectados.
 
-No se promete ausencia absoluta de defectos a partir de pruebas parciales. El cierre de la próxima ronda debe indicar los casos realmente ejecutados, sus resultados y cualquier limitación encontrada.
+No se promete ausencia absoluta de defectos a partir de pruebas parciales. El cierre formal está en el informe del entregable2 y conserva versión, fechas reales, resultados y limitaciones.

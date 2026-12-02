@@ -1,0 +1,51 @@
+
+> cotify-sv@1.0.0 check
+> npm test && npm run typecheck && npm --prefix mobile run lint
+
+
+> cotify-sv@1.0.0 test
+> tsx --test tests/*.test.ts
+
+✔ complete API flow: auth, isolation, sync, conflicts, PDF, password revocation (1324.500625ms)
+✔ auth endpoints: validation errors, profile, logout and health (209.134833ms)
+✔ quote lifecycle: independent IDs, emit before PDF, sync limit (241.405167ms)
+✔ Figma example totals are exact integer cents (0.756042ms)
+✔ fractional quantity rounds extended line once (0.086208ms)
+✔ labor acquisition cost is subtracted from profit (0.066041ms)
+✔ sync retains edits made while request was in flight (0.108916ms)
+✔ conflicts preserve remote and create a distinct local draft (0.0745ms)
+✔ canonical quote comparison ignores object key insertion order (0.540041ms)
+✔ decimal quantities round half a cent consistently in all financial totals (0.181375ms)
+✔ edits made during a pull retain their base revision to detect remote conflicts (0.049041ms)
+✔ lineTotal rejects non-integer cents, negative quantity, and unsafe overflow (0.201917ms)
+✔ item financials report a null margin at zero cost and a loss when sale is below cost (0.090792ms)
+✔ money formats cents as USD (7.952458ms)
+✔ empty items yield zero totals (0.057875ms)
+✔ normalizeQuote trims phone and description as well as names (0.0375ms)
+✔ remote-only quotes from another device are preserved as synced (0.041916ms)
+✔ a locally synced quote absent remotely is retained (0.033541ms)
+✔ a clean resend matching its snapshot keeps the server copy (0.051ms)
+✔ credentials normalize email to lowercase and enforce password length (1.243417ms)
+✔ registration trims the name and rejects empty or oversized names (0.24975ms)
+✔ item schema enforces numeric bounds and the per-line total limit (0.564666ms)
+✔ quote schema requires items before emitting and validates fields (0.813916ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2066.249208
+
+> cotify-sv@1.0.0 typecheck
+> tsc --noEmit && npm --prefix mobile run typecheck
+
+
+> cotify-mobile@1.0.0 typecheck
+> tsc --noEmit
+
+
+> cotify-mobile@1.0.0 lint
+> expo lint
+

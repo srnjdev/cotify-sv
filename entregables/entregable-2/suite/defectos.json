@@ -1,0 +1,28 @@
+[
+  {
+    "id": "DEF-001",
+    "cases": [
+      "TC-025",
+      "TC-030",
+      "TC-049"
+    ],
+    "title": "Importes extremos se parten o solapan en tarjetas de ítems y totales",
+    "preconditions": "APK1.0.0, Android15/API35, densidad420, cuenta QA y cotización válida. Revisión de capturas E01 existentes del 27/11.",
+    "steps": "1. Crear ítem de cantidad1000000, costo0.25 y venta0.50 (TC-025).\n2. Observar resumen inferior Costo/Ganancia.\n3. Repetir con precio10000000 y cantidad1/1000 (TC-030/049).\n4. Comparar lectura y posición de importes con los datos persistidos.",
+    "expected": "Importes completos y legibles, sin división que dificulte su lectura ni solapamiento entre costo, venta y controles.",
+    "obtained": "En las capturas, los importes de la tarjeta inferior saltan de línea por columna estrecha. Con extensión10000000000 USD, costo/venta de la tarjeta de ítem se aproximan o solapan. El valor numérico calculado/persistido coincide con los límites esperados.",
+    "severity": "Baja",
+    "priority": "P3",
+    "status": "Abierto",
+    "reportedAt": "2026-11-28T11:37:16-06:00",
+    "discoveredBy": "Codex / revisión visual de evidencias",
+    "environment": "APK1.0.0 / Android15/API35 / Pixel_7 emulado / densidad420",
+    "evidence": [
+      "evidencias/TC-025/TC-025_ANDROID_E01.png",
+      "evidencias/TC-030/TC-030_ANDROID_E01.png",
+      "evidencias/TC-049/TC-049_ANDROID_E01.png"
+    ],
+    "proposedFix": "Ampliar/adaptar la columna de importes y permitir altura flexible en tarjetas; probar valores extremos en ambas densidades.",
+    "retest": "Pendiente; no se afirma corrección ni se cambia el APK de la línea base."
+  }
+]

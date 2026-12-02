@@ -1,0 +1,10 @@
+{
+  "http": 400,
+  "response": {
+    "error": "Revisa los datos ingresados.",
+    "details": [
+      "Too small: expected string to have >=8 characters"
+    ]
+  },
+  "passwordLength": 7
+}

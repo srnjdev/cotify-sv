@@ -1,0 +1,2762 @@
+{
+  "request": {
+    "id": "891189ff-fb8f-4d92-9f7b-2bb9ad89626c",
+    "code": "COT-2026-5EE1BE9C",
+    "client": "Cliente QA",
+    "title": "Conflicto Remoto",
+    "phone": "",
+    "description": "",
+    "status": "Borrador",
+    "items": [
+      {
+        "id": "84b4133b-10da-4ea7-8923-97c6274ac9d0",
+        "name": "Cable Conflicto",
+        "kind": "material",
+        "quantity": 1,
+        "unit": "ud",
+        "costCents": 1200,
+        "saleCents": 1500
+      }
+    ],
+    "updatedAt": "2026-11-28T01:22:59.097Z",
+    "revision": 3,
+    "synced": true
+  },
+  "http": 200,
+  "response": {
+    "accepted": [
+      {
+        "id": "891189ff-fb8f-4d92-9f7b-2bb9ad89626c",
+        "code": "COT-2026-5EE1BE9C",
+        "client": "Cliente QA",
+        "title": "Conflicto Remoto",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "84b4133b-10da-4ea7-8923-97c6274ac9d0",
+            "name": "Cable Conflicto",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 1200,
+            "saleCents": 1500
+          }
+        ],
+        "updatedAt": "2026-11-28T01:23:27.496Z",
+        "revision": 4,
+        "synced": true
+      }
+    ],
+    "conflicts": [],
+    "quotes": [
+      {
+        "id": "891189ff-fb8f-4d92-9f7b-2bb9ad89626c",
+        "code": "COT-2026-5EE1BE9C",
+        "client": "Cliente QA",
+        "title": "Conflicto Remoto",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "84b4133b-10da-4ea7-8923-97c6274ac9d0",
+            "name": "Cable Conflicto",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 1200,
+            "saleCents": 1500
+          }
+        ],
+        "updatedAt": "2026-11-28T01:23:27.496Z",
+        "revision": 4,
+        "synced": true
+      },
+      {
+        "id": "69f655f5-74d0-4604-9fcb-008f7fdd2ffe",
+        "code": "COT-2026-561F8179",
+        "client": "Cliente QA",
+        "title": "Trabajo Offline",
+        "phone": "",
+        "description": "",
+        "status": "Emitida",
+        "items": [
+          {
+            "id": "67887099-ab21-4ddb-bf0d-8afed3436ba3",
+            "name": "Cable Offline",
+            "kind": "material",
+            "quantity": 2,
+            "unit": "ud",
+            "costCents": 1200,
+            "saleCents": 1500
+          }
+        ],
+        "updatedAt": "2026-11-28T01:20:21.047Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "ff74b56f-8daa-42ec-81d9-90f6b066834b",
+        "code": "COT-2026-A6FCDF47",
+        "client": "Cliente QA",
+        "title": "Test ESC",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [],
+        "updatedAt": "2026-11-28T01:15:40.174Z",
+        "revision": 2,
+        "synced": true
+      },
+      {
+        "id": "c569442e-0423-4bdb-bbf6-bcca3704e4e4",
+        "code": "COT-2026-C9CF34C4",
+        "client": "Segundo cliente",
+        "title": "Autosave B",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [],
+        "updatedAt": "2026-11-28T01:02:20.486Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "196d6d01-f234-4056-8cd2-bde7c024c1da",
+        "code": "COT-2026-78EC4739",
+        "client": "Cliente QA",
+        "title": "Autosave A",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "bc8d4f3f-4721-494c-80d4-e8a9de35e4ca",
+            "name": "Cable autosave",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 1200,
+            "saleCents": 1500
+          }
+        ],
+        "updatedAt": "2026-11-28T01:01:35.430Z",
+        "revision": 2,
+        "synced": true
+      },
+      {
+        "id": "08850f00-1a54-4bbf-abc4-1ec9c04ab027",
+        "code": "COT-2026-E404B553",
+        "client": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+        "title": "Longitud cliente",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [],
+        "updatedAt": "2026-11-28T01:00:20.347Z",
+        "revision": 2,
+        "synced": true
+      },
+      {
+        "id": "f1b9db92-98be-4704-b8f8-cc21b4b5f757",
+        "code": "COT-2026-2852CDF0",
+        "client": "Cliente QA",
+        "title": "Longitud cliente",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [],
+        "updatedAt": "2026-11-28T00:58:23.047Z",
+        "revision": 2,
+        "synced": true
+      },
+      {
+        "id": "48eb86c5-6ff1-4f48-bff6-1b239a29f5d3",
+        "code": "COT-2026-922D1314",
+        "client": "Cliente QA",
+        "title": "TC-050",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [],
+        "updatedAt": "2026-11-28T00:57:07.963Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "517f60fd-41b6-4b80-b802-b1e80c264ff7",
+        "code": "COT-2026-C009A6E3",
+        "client": "Cliente QA",
+        "title": "TC-049",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "a75c2edc-1d6d-424a-88e2-3a3a23b32b57",
+            "name": "TC-049",
+            "kind": "material",
+            "quantity": 1000,
+            "unit": "ud",
+            "costCents": 1000000000,
+            "saleCents": 1000000000
+          }
+        ],
+        "updatedAt": "2026-11-28T00:56:52.946Z",
+        "revision": 2,
+        "synced": true
+      },
+      {
+        "id": "b860d46e-756e-4a52-8055-5652d3a3d6c3",
+        "code": "COT-2026-FDA6290B",
+        "client": "Cliente QA",
+        "title": "TC-031",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [],
+        "updatedAt": "2026-11-28T00:55:22.852Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "51391d0b-ba0a-4500-b16e-2c82a4171c57",
+        "code": "COT-2026-966071AF",
+        "client": "Cliente QA",
+        "title": "TC-030",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "8946767c-93a4-433a-aa67-5fb9100525ab",
+            "name": "TC-030",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 1000000000,
+            "saleCents": 1000000000
+          }
+        ],
+        "updatedAt": "2026-11-28T00:55:07.833Z",
+        "revision": 2,
+        "synced": true
+      },
+      {
+        "id": "20009552-8aeb-49b1-a688-3160f74b5df6",
+        "code": "COT-2026-CF9E5C40",
+        "client": "Cliente QA",
+        "title": "TC-029",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [],
+        "updatedAt": "2026-11-28T00:53:37.731Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "c24638fc-081d-4bb2-94be-209f42a66504",
+        "code": "COT-2026-759918F2",
+        "client": "Cliente QA",
+        "title": "TC-028",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [],
+        "updatedAt": "2026-11-28T00:52:52.682Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "5e9bb8f6-5c13-4036-b46e-1b4b166bf03e",
+        "code": "COT-2026-E27221FA",
+        "client": "Cliente QA",
+        "title": "TC-027",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "b25ed46c-72eb-4394-b304-90a24baf1937",
+            "name": "TC-027",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 0
+          }
+        ],
+        "updatedAt": "2026-11-28T00:52:37.665Z",
+        "revision": 2,
+        "synced": true
+      },
+      {
+        "id": "89e63f3f-ee59-4e0f-9e34-16fb248a3033",
+        "code": "COT-2026-B924B912",
+        "client": "Cliente QA",
+        "title": "TC-026",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [],
+        "updatedAt": "2026-11-28T00:51:07.564Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "c0e551fa-22b5-44b5-b8ac-18ae2574adf3",
+        "code": "COT-2026-6234A88A",
+        "client": "Cliente QA",
+        "title": "TC-025",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "187d4930-2629-4987-a49a-2cbeb910ff68",
+            "name": "TC-025",
+            "kind": "material",
+            "quantity": 1000000,
+            "unit": "ud",
+            "costCents": 25,
+            "saleCents": 50
+          }
+        ],
+        "updatedAt": "2026-11-28T00:50:52.561Z",
+        "revision": 2,
+        "synced": true
+      },
+      {
+        "id": "437bebc8-4b7c-4868-960f-e56369732e75",
+        "code": "COT-2026-C56D08DB",
+        "client": "Cliente QA",
+        "title": "TC-023",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [],
+        "updatedAt": "2026-11-28T00:49:22.463Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "076183fc-dec1-433c-a270-a846c347568d",
+        "code": "COT-2026-3A5CEDF9",
+        "client": "Cliente QA",
+        "title": "TC-022",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [],
+        "updatedAt": "2026-11-28T00:48:37.395Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "0f5ca6e5-0625-4f18-ab26-ce0ec2304661",
+        "code": "COT-2026-124C9209",
+        "client": "Cliente QA",
+        "title": "Fronteras Android",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [],
+        "updatedAt": "2026-11-28T00:48:22.384Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "5e5477c4-77e4-471a-a7ab-751795ee9461",
+        "code": "COT-2026-FE058815",
+        "client": "Cliente QA",
+        "title": "TC-022",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [],
+        "updatedAt": "2026-11-28T00:44:51.046Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "9a7ef4ba-ddb8-4197-a592-1dd0f07273c9",
+        "code": "COT-2026-B2E82E29",
+        "client": "Cliente QA",
+        "title": "Fronteras Android",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [],
+        "updatedAt": "2026-11-28T00:44:36.032Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "589f5972-391d-4617-8934-9081bdeafd63",
+        "code": "COT-2026-3FF43B3D",
+        "client": "Cliente QA",
+        "title": "Costo cero",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "febb79ca-c74c-4dc1-ba05-9a4cfcd962b4",
+            "name": "Sin costo",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1500
+          }
+        ],
+        "updatedAt": "2026-11-28T00:43:50.982Z",
+        "revision": 2,
+        "synced": true
+      },
+      {
+        "id": "2601336b-ffef-4b3c-8ece-634aabd333a1",
+        "code": "COT-2026-EBBCC508",
+        "client": "Cliente QA",
+        "title": "Costo cero",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [],
+        "updatedAt": "2026-11-28T00:41:58.214Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "327e1d01-f03f-465d-a116-97e0dc974efa",
+        "code": "COT-2026-BDBE1FB0",
+        "client": "Cliente QA",
+        "title": "Costo cerov by see by see by see",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [],
+        "updatedAt": "2026-11-28T00:38:09.881Z",
+        "revision": 3,
+        "synced": true
+      },
+      {
+        "id": "61779b4e-cc99-4fa3-a8fa-436a06dd66f8",
+        "code": "COT-2026-1D74E6B8",
+        "client": "Cliente QA",
+        "title": "Costo cerov by see see by see by",
+        "phone": "Costo cero",
+        "description": "",
+        "status": "Borrador",
+        "items": [],
+        "updatedAt": "2026-11-28T00:35:54.779Z",
+        "revision": 7,
+        "synced": true
+      },
+      {
+        "id": "cf205385-e3ec-4eeb-b6b4-a6f5596aa072",
+        "code": "COT-2026-2BF5C1E2",
+        "client": "Cliente QA",
+        "title": "Costo cerov by see by see by see",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [],
+        "updatedAt": "2026-11-28T00:29:27.637Z",
+        "revision": 3,
+        "synced": true
+      },
+      {
+        "id": "8dc44429-ff8d-421c-9df6-9f0ad7652857",
+        "code": "COT-2026-D22B60E5",
+        "client": "Cliente QA",
+        "title": "Costo cero",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [],
+        "updatedAt": "2026-11-28T00:26:17.675Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "fa300812-5138-4469-947b-e469dc168d60",
+        "code": "COT-2026-0E7EB7C6",
+        "client": "Cliente QA",
+        "title": "Porcentaje 25",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "f188f723-f0c6-4ceb-a9b1-ef6fe28a13ec",
+            "name": "Recargo",
+            "kind": "material",
+            "quantity": 2,
+            "unit": "ud",
+            "costCents": 1200,
+            "saleCents": 1500
+          }
+        ],
+        "updatedAt": "2026-11-28T00:21:48.022Z",
+        "revision": 2,
+        "synced": true
+      },
+      {
+        "id": "70380b78-4d77-48bf-831d-d498f8d511bc",
+        "code": "COT-2026-8A0A76CB",
+        "client": "Cliente QA",
+        "title": "Suma por linea",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "a73c205f-de3b-46bd-b76e-c2dff3d2a070",
+            "name": "Fraccion A",
+            "kind": "material",
+            "quantity": 0.58,
+            "unit": "ud",
+            "costCents": 25,
+            "saleCents": 50
+          },
+          {
+            "id": "8a94611d-43e8-4b7e-bba7-fb4d3b6acbe2",
+            "name": "Fraccion B",
+            "kind": "material",
+            "quantity": 0.58,
+            "unit": "ud",
+            "costCents": 25,
+            "saleCents": 50
+          }
+        ],
+        "updatedAt": "2026-11-28T00:21:02.969Z",
+        "revision": 3,
+        "synced": true
+      },
+      {
+        "id": "9f069ac8-936a-44f3-97d9-680ac6661a21",
+        "code": "COT-2026-A4963321",
+        "client": "Cliente QA",
+        "title": "TC-017",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "bb79831e-844b-4965-909c-e6e1145ef89a",
+            "name": "Fraccion TC-017",
+            "kind": "material",
+            "quantity": 0.59,
+            "unit": "ud",
+            "costCents": 25,
+            "saleCents": 50
+          }
+        ],
+        "updatedAt": "2026-11-28T00:19:47.885Z",
+        "revision": 2,
+        "synced": true
+      },
+      {
+        "id": "d56c747b-cec2-4eb0-8622-0ec5fb5e84fa",
+        "code": "COT-2026-E30F4052",
+        "client": "Cliente QA",
+        "title": "TC-016",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "6d7431e4-1d63-4dab-9517-fe0753a39be7",
+            "name": "Fraccion TC-016",
+            "kind": "material",
+            "quantity": 0.58,
+            "unit": "ud",
+            "costCents": 25,
+            "saleCents": 50
+          }
+        ],
+        "updatedAt": "2026-11-28T00:18:47.821Z",
+        "revision": 2,
+        "synced": true
+      },
+      {
+        "id": "c36c8409-17a8-4ec0-b041-58923630e1f2",
+        "code": "COT-2026-080A124B",
+        "client": "Cliente QA",
+        "title": "TC-015",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "18a1dbaf-a353-4286-8c18-5a71540fe4d6",
+            "name": "Fraccion TC-015",
+            "kind": "material",
+            "quantity": 0.57,
+            "unit": "ud",
+            "costCents": 25,
+            "saleCents": 50
+          }
+        ],
+        "updatedAt": "2026-11-28T00:18:02.768Z",
+        "revision": 2,
+        "synced": true
+      },
+      {
+        "id": "7132fe15-8a43-419f-aca6-764f502ac575",
+        "code": "COT-2026-D6BAC5A3",
+        "client": "Cliente QA",
+        "title": "TC019",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "34bee63c-5271-44eb-ae74-06eb73945e04",
+            "name": "Cable",
+            "kind": "material",
+            "quantity": 20,
+            "unit": "ud",
+            "costCents": 125,
+            "saleCents": 175
+          },
+          {
+            "id": "258ee383-17c3-4e7c-82c1-6bdd0a6893eb",
+            "name": "Breaker",
+            "kind": "material",
+            "quantity": 2,
+            "unit": "ud",
+            "costCents": 1200,
+            "saleCents": 1700
+          },
+          {
+            "id": "4fe1cab7-1f0e-4764-b907-5ba81f0f3c59",
+            "name": "Mano de obra",
+            "kind": "labor",
+            "quantity": 1,
+            "unit": "servicio",
+            "costCents": 4000,
+            "saleCents": 12000
+          }
+        ],
+        "updatedAt": "2026-11-28T00:17:17.718Z",
+        "revision": 4,
+        "synced": true
+      },
+      {
+        "id": "f859a375-eb07-458a-a5ce-0d5c2d439e1f",
+        "code": "COT-2026-45299133",
+        "client": "Cliente QA",
+        "title": "Debug Labor",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [],
+        "updatedAt": "2026-11-28T00:12:41.033Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "ea7f8b01-7fa2-4d61-8b4a-030add7f11b5",
+        "code": "COT-2026-B6AA9766",
+        "client": "Cliente QA",
+        "title": "TC019",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "d18049bf-7a45-4811-ac1b-aed9a4f5082b",
+            "name": "Cable",
+            "kind": "material",
+            "quantity": 20,
+            "unit": "ud",
+            "costCents": 125,
+            "saleCents": 175
+          },
+          {
+            "id": "1705bc93-6946-403d-a90b-b2347efe6459",
+            "name": "Breaker",
+            "kind": "material",
+            "quantity": 2,
+            "unit": "ud",
+            "costCents": 1200,
+            "saleCents": 1700
+          }
+        ],
+        "updatedAt": "2026-11-28T00:12:26.244Z",
+        "revision": 3,
+        "synced": true
+      },
+      {
+        "id": "546b5d91-e920-4e87-9f91-52613433721c",
+        "code": "COT-2026-CE276E18",
+        "client": "Cliente QA",
+        "title": "Labor Costco 40",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [],
+        "updatedAt": "2026-11-27T23:46:33.800Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "da6d7730-f9b4-4902-bc08-dd8629b8a4b2",
+        "code": "COT-2026-AF4395AB",
+        "client": "Cliente Referencia",
+        "title": "Ejemplo E1 189",
+        "phone": "",
+        "description": "",
+        "status": "Emitida",
+        "items": [
+          {
+            "id": "cac03ce6-07b1-4c40-88a0-c0dfef5d8b58",
+            "name": "Cable",
+            "kind": "material",
+            "quantity": 20,
+            "unit": "ud",
+            "costCents": 125,
+            "saleCents": 175
+          },
+          {
+            "id": "31cd4052-0ccd-4496-ae8e-9dba9b8b4225",
+            "name": "Breaker",
+            "kind": "material",
+            "quantity": 2,
+            "unit": "ud",
+            "costCents": 1200,
+            "saleCents": 1700
+          },
+          {
+            "id": "0bf32a11-dce1-4d94-a625-5d33cb54c7f0",
+            "name": "Mano de obra",
+            "kind": "labor",
+            "quantity": 1,
+            "unit": "servicio",
+            "costCents": 0,
+            "saleCents": 12000
+          }
+        ],
+        "updatedAt": "2026-11-27T23:45:53.762Z",
+        "revision": 5,
+        "synced": true
+      },
+      {
+        "id": "d2561b89-df39-4965-be14-a0aa5c924af6",
+        "code": "COT-2026-B7A3EF23",
+        "client": "Cliente API QA",
+        "title": "TC-049",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "d8a34296-fca1-4e6a-b29e-7a5487a08f19",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1000,
+            "unit": "ud",
+            "costCents": 1000000000,
+            "saleCents": 1000000000
+          }
+        ],
+        "updatedAt": "2026-11-27T23:40:18.713Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "90b8458a-e308-4b96-bf20-d932e2c69e92",
+        "code": "COT-2026-9E68A49B",
+        "client": "Cliente API QA",
+        "title": "TC-030",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "b9ce8e49-7f36-4672-9146-38e098c9f921",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 1000000000,
+            "saleCents": 1000000000
+          }
+        ],
+        "updatedAt": "2026-11-27T23:40:18.709Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "2edca6de-3be4-4c5a-85ae-3d6ac8c14842",
+        "code": "COT-2026-85B0A9A5",
+        "client": "Cliente API QA",
+        "title": "TC-027",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "7ba51e29-ddf0-4b1d-b7a0-9cf66953d271",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 0
+          }
+        ],
+        "updatedAt": "2026-11-27T23:40:18.704Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "b6ab1a79-8eda-4928-a652-ecfca263c016",
+        "code": "COT-2026-D656BF2F",
+        "client": "Cliente API QA",
+        "title": "TC-025",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "24fca766-461e-4b8c-aeb4-f470d0922fce",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1000000,
+            "unit": "ud",
+            "costCents": 25,
+            "saleCents": 50
+          }
+        ],
+        "updatedAt": "2026-11-27T23:40:18.700Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "7ec1afea-e806-41e1-a293-f9c3aab7be9e",
+        "code": "COT-2026-EFD9ED33",
+        "client": "Cliente API QA",
+        "title": "TC-024",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "bfc943ac-9591-4344-a725-057557a10c0f",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 0.58,
+            "unit": "ud",
+            "costCents": 25,
+            "saleCents": 50
+          }
+        ],
+        "updatedAt": "2026-11-27T23:40:18.697Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "2dbbd4e9-0615-4a4c-8418-e3ef042d0f2e",
+        "code": "COT-2026-0A5620C1",
+        "client": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+        "title": "TC-012",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "32e04334-8210-43f3-afa4-80b521a2258c",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 25,
+            "saleCents": 50
+          }
+        ],
+        "updatedAt": "2026-11-27T23:40:18.690Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "cc0545bb-3b5c-4e32-9fb4-286cdd921f5f",
+        "code": "COT-2026-D41B6992",
+        "client": "Cliente API QA",
+        "title": "Reintento respuesta perdida",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "955be7e5-f3c9-43e1-a883-2636d075832d",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 25,
+            "saleCents": 50
+          }
+        ],
+        "updatedAt": "2026-11-27T23:40:18.682Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "3e2d9a85-6b77-4f8a-b4f0-4243b6a5c7ce",
+        "code": "COT-2026-8C18EF77",
+        "client": "Cliente API QA",
+        "title": "TC-032",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "3a4cf225-d00c-4c4f-a4ff-e4ea5556110c",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "c6d801bc-8ad1-4729-af3c-db56aee3a2bb",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "93e2f107-7005-425e-a564-e12fb925eb88",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "04bd644c-b9d1-4a12-b547-0c01142f3da2",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "1ed5528f-7651-48ab-a911-04b5ecbea480",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "21c8be5b-adf7-4d76-aad0-cb31643e601d",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "27a89768-90b2-4159-8c87-e3ee0844a770",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "943a6065-621d-4546-832e-cb4bbde9264c",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "68642643-abb9-4602-b489-fe266b5f951b",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "020bebff-a986-4e4e-9939-874fe05c3ba4",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "701f1dfd-0067-46fe-a2f1-e73e1a6e35f2",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "70812957-b152-433f-8e67-28c708489121",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "3351916a-896f-4a60-9926-d41e23381451",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "3f319cae-4430-4dc3-bd67-ee6a459788e9",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "f1410cf2-c208-4f6f-b16f-430089a3c24e",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "ba09929f-c942-4660-a73b-3c7dd3b4f58a",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "de1fa3fd-8943-4204-a037-853b7e79a21e",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "8ed912d8-d003-45c5-bb96-ae8b6dbeaae5",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "50bfdcde-0d01-4ba8-bbb9-f1badab4f6c6",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "3febe560-4f40-4cd6-a358-b7f0fd5d9047",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "152ab1a4-8841-4f5f-9824-1e3f1bd42cde",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "c1e323f6-c8db-4c70-ab99-120547397e1c",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "08d5b9d3-a18e-4d1e-97ea-7683d8a9225d",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "4b321f20-e06e-4184-92f3-401e8b8f511e",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "de4a8e2b-0cbd-41fe-a97d-1c436ab61f12",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "800c58e9-26a6-4401-bda5-e88d9b82e18c",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "7f9b9f9c-1a78-44ab-9af9-a6c24e642bcf",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "c4c9afd3-c724-47f2-b64c-e9aa8d0568d7",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "f4612a59-dcc3-4e66-8d3f-910a290cfd59",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "83052793-6ff1-4de9-bc5b-0d89a691bcb1",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "ba9436d5-f26a-4aa5-9474-d73f9b16f8d6",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "1ec50e09-bbc8-4a9f-885d-7252206c0b42",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "f9623cff-9863-4221-9dde-49d5127feb5b",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "64149ad2-7d83-480a-870e-ef5d0852d14d",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "a8ff83e1-94ba-49de-b3ba-04683f3881bd",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "e19a5985-715b-4770-b4eb-3db2d5c22f55",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "c4e73a64-5648-4ef7-bb00-ab53d3f04690",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "da0acd2d-59d9-4d1b-9f25-f140a04f99f7",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "d477756b-e62c-4c73-bbce-0cbc4139c154",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "37eb3c13-61ba-46c2-9ca0-d1e38879576f",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "95420f10-5a44-4e2f-8d2f-85677294d29a",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "914a8ccb-d8e1-41dd-bee3-2d57c5aa60d1",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "d8816aea-f75c-4256-8abc-da9fde7d69a9",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "bf55576f-3f1c-4b81-84fa-51c6f3b6d7fc",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "f3e5ceab-7393-4b83-b85d-73942c1f1283",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "5c3ad1c1-46ed-4ec5-8b84-3d0c267c0ea8",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "beeca338-38c8-48b8-883b-fcdc0899ec73",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "ef03ca61-c8d0-4d7e-ab2d-be15e0b5d5b3",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "8292a3c5-2184-4c82-a604-6d2bedb46111",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "ed2ad8ba-de1d-46f6-a780-414487c072a1",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "eb6bf435-bcbb-4a45-b72d-9071ecb2ecda",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "9b956fad-c071-412a-9777-8087350118e3",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "88001d95-4fae-4ba0-b7da-22ea96365e0e",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "7da00fe7-b592-4a69-894a-72a8868007e7",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "35d0bb99-eb41-47ae-b9d2-529c2b98f92a",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "95fe72cd-4dc0-4d2c-9108-ae3213d22383",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "d737d004-c116-41df-93f9-acb9858ce14f",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "c13d06ee-421f-4872-8c0d-1212e84f004b",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "0ec24ff5-644c-4709-bd10-8f6b26d5af7d",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "3c802b4b-aef6-41db-a200-69a848c46bf6",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "947a922f-792b-419f-9f66-d317d7807f42",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "b21738c2-4676-4b50-ace0-d11919a12266",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "fcca6fff-9d6d-4e40-a70e-83ec8ce499bd",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "ce629f4d-2f57-4e1b-838e-6c5e12f81e73",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "be7a0382-e797-4013-b977-e2b826009500",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "03e9ad8a-f91e-476a-aaec-9ad46efb9780",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "34e8c8a5-f2ed-493c-a60c-8d882fcd5518",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "876e3d06-af51-43ed-b6e5-34eab190b5da",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "5e13abdf-8663-47e9-a0d0-4e534f0db24d",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "6cc75030-ae70-4fc7-b239-b61147b18112",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "85568eb5-ff5b-4a1f-9067-272d141fda7c",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "011cbcd3-540e-4aa5-96ec-a754e965f8d2",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "4416723c-36be-41c9-b9d9-f3612f43b3cd",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "7d61a9ab-1575-4ff8-93c0-b14f922d02ec",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "4968d70d-b682-42fd-945a-a86d44c64003",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "86a1880a-d8be-4dce-aac7-9f092329b212",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "ccb09b5c-2f79-4f1c-90ee-c66b9d9ac6d0",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "20b29e26-198d-43fa-a52f-7ed165116f81",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "bb434cce-bb9a-45e2-976e-4249733af848",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "b21c8635-2b31-47ca-97d5-d546f8461fab",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "863269f9-66a9-4a42-8630-84f755c3d0d6",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "b2a66fc7-d0fe-46e7-8693-777d1fbb7a6a",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "5c270213-5bcf-4fd0-9e1d-64b151bea54d",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "b1cdb40c-c059-4e97-ab6f-ed75a5bc4ae1",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "a997c8ff-86cc-4ebd-b87b-d1b556dcb367",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "a8bdc4c5-7f57-4d2d-9fa4-1272b2cbba05",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "59cc561d-9f83-4e5d-a341-958fa7b8f1cf",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "2c2d5df1-02a6-4747-9092-f0d52ec4271d",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "c9a6b32f-df6b-4695-bdf8-419c5e01d90e",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "22d54999-7cc7-474d-91ef-a012343578c5",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "82c37e62-9c0f-40af-9e11-fbd6153e5c7d",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "8f4c2243-2a38-4453-ac04-41adb21114fa",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "30ee639c-926f-4510-a2f1-d6e4cdf55c99",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "2431251c-f1d1-417f-9e99-9737b9ce2b10",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "8d1c73b5-151b-473a-8116-2a0f9bfc55b2",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "cfa6579a-7cb5-448b-bcdb-d884ac425143",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "c042b6e4-76fb-44ca-978c-35e101641b29",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "34970400-0dec-4506-abeb-5dbb62a661be",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "28425645-3a12-4825-b992-5c04df11dbea",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "2db1bb4e-1eb8-4290-be17-df0c5f4f18d1",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "040f60d8-fb6e-4dd8-bbd1-b2aed885e647",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "f90d05bb-e668-46ba-882b-28a673ebd697",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "e39e7fa7-fbc8-4d5b-bb46-b48c20b07fa9",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "a0f4a8e3-3450-443f-b018-c08ac680c595",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "21bb4fad-62c0-47b9-8d56-80591486fcc0",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "44bd8595-cae5-4b69-9473-58ad83c198c1",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "8bf39311-43cd-4c3e-85ab-b233d0dd2ede",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "f195b389-655b-43ef-95ca-88bc4198a9ca",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "6ef72d0c-50fe-4dca-a5ef-885ff50106b5",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "abc8531a-980e-4669-9969-1eb55c5a9aca",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "97facd0c-06c8-4730-99b8-db393ac1d938",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "2d368a83-094f-496c-91f4-b3204e617aee",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "615fd9d1-6dc5-4341-8e1d-5129a50c557f",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "3b5261ca-5a00-4edb-a9bf-200305b82bf7",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "10aba333-0dae-4af0-98e9-7ac40cac059e",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "8ebf91a3-2540-4038-93e9-fe844f446bd6",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "acfbb7b9-1667-4eb8-a6f1-2c923df122ef",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "a0767d2a-700b-473d-a0f3-1d5a95c685ad",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "c606e5c7-bf64-4b23-9763-d4b7ee2ea2bb",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "1bc87815-3dde-432f-8af8-95dc090cef04",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "61662470-f131-434d-b277-0219c9378a85",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "b60deb97-9eef-4723-8916-9e57d3f58be8",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "6fbba58d-4256-4f93-a7ee-858ccc0c1d35",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "5f033c0a-4e7d-4386-8b2e-28cb8a8d601e",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "5b3bf13e-93f2-4c41-9efc-319c6d95f2a1",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "190fa299-3a86-4e80-a4eb-1f03b88042e0",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "481bb5a6-2f53-4e25-a0fe-ccb17756aadb",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "2d93de6a-8f6a-4a22-975c-ec7a0dad0b10",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "176ef60d-8398-496d-b2ac-3bea70e5aa5d",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "82ae685a-bf1a-4f40-a12b-e44614f52e1a",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "29d1fd2b-a72c-4f04-a17c-f5a7e5cc2881",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "75abd7c2-e705-4202-bb78-35fac18bd23e",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "97804d35-ea97-47d1-a867-e84c515b4075",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "6be31d07-23d1-420d-aeb0-1bf4e156415b",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "d880036c-ea0c-4384-8286-eaedd3613111",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "67dc7683-8e74-4300-a174-b34ddc0315da",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "3781e947-04d7-4537-b321-3fff335edd66",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "8bea7684-41f7-4cdf-94fc-754ef9146aa5",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "01868309-a833-43f3-a250-9c476de3845d",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "5b57aa34-4dfc-4353-83dc-d20ce24c1515",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "9891ba63-82d4-463c-8fd9-d286f996c759",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "2b507dc1-b9d0-49bb-8eb5-1b615d83c8c6",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "c694a935-de53-4c07-8249-41ea8967811e",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "5c67f2ba-1eb0-41c1-b67b-ce402a71128c",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "76bd9b53-2020-470e-9190-4402b875b9a5",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "0c20d5f4-7bd8-45ca-bde7-ac9ff06abdc9",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "6d8998eb-03a9-4d74-8b19-cdb2e9986903",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "56f49f52-8107-4232-baab-e7961fb7b8ed",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "0167de0a-afe7-42d2-baee-94c4ec1ee46b",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "b007f7cd-f742-4fcb-af3c-1c85ce4ce10b",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "d4a9a534-94b8-49fa-af08-506f21fb8d63",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "eda1774b-2989-4396-962c-2fd142879f89",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "12aebddd-a962-4330-af8a-6f70b197913d",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "4a1e8959-b895-4f53-b5a4-66470082a189",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "ca7aab34-1603-480d-9363-3b5b8dae281e",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "754ba31e-b4be-4774-9ca0-7dc4d8556c25",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "5b7bea54-5815-4287-b6ef-1cec2e90b739",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "26d0be88-c1d7-494f-a0e4-e3c607bbc9be",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "fb3be901-4343-434f-82b9-d949206d91b1",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "3785d8bd-4b19-4354-a071-4700baa0987f",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "dc69383a-ff68-430e-a9df-4d61de5841f5",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "e048d885-6e05-4e8a-aad2-c6a134c9ada0",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "a361a943-1ac3-475d-af6c-d3b08a5b9329",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "a75f757c-dac6-41a7-a734-ac34c555265f",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "b2702d8d-60e8-45e8-9c0d-01bc7a9b8358",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "45d6da2a-bd21-4290-b5ab-837628b39c6c",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "37d037cc-a857-4e4b-ab80-c25cfc8435f1",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "6012ae5b-8e48-4242-9d5a-4b8c0c6bf815",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "0b1adedd-7ea2-4c9e-8f00-70c099cd3dde",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "1d2ece50-551e-4204-b7be-98bd2acd5cae",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "8e36e7ef-ac50-4f58-ba63-92517bf9efca",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "8122e3bd-eb3f-4a14-9025-bf1bd2b42562",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "f904895f-c875-438f-a7ea-80f7906122f2",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "59f6dcef-4707-4441-a133-024b7d1bd65f",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "048c7d43-bc8a-4979-8506-52b216559934",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "b9d99154-1560-49dd-a1e1-4a6e2957117d",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "d48b1ea8-a2ac-4ee0-bb24-c3f470b5f692",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "2128ae93-e7ae-4d61-9639-883157554532",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "4a1b1d30-dd81-4e93-9cef-bb93d2e6c536",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "e2897b9d-4f16-4c7c-8084-9040534b4bf1",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "697de4dd-f132-490a-9b37-2179e1ee8c56",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "64095228-46e8-42cc-9099-e0b6e2e2b5b3",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "e25d20f4-5ceb-4498-8f40-b13b58484c80",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "9750743b-ab81-4f80-8b28-e7a983e26c63",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "28bd639e-7237-4bc3-9294-71eb18e15b3b",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "7254e84e-fbe4-4a03-b02f-ca0a363f551f",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "ece1e5ec-dfac-4f09-82ee-416eb40af91a",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "87a08921-ed91-42df-9b6d-5a5c53ccb155",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "9eeed954-c5d8-43ba-9dbc-4887daa4773d",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "41830eb8-8d54-40ee-91be-0b59d294b8e8",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "5865867b-73ca-4d51-ab93-5a632b122fd0",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "6b5890c2-4e60-490b-b322-70de1260ec38",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "4a2bf505-b057-41df-9f8b-4512baeeb42f",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "d55920b4-4e04-4cfa-b1f7-4c6bfb1dc393",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "9ff57dea-14fc-4d73-a29a-8c87e0d8b2f6",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "4e129613-c6c0-4901-8859-a1c5f204d760",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "13589b45-aaf3-4566-a200-0c6d15a4591d",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "74ab1468-3fae-42c2-b6f0-7d4f04413d7d",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "9a04f283-1b1f-49d8-833e-314e7fedfc0f",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          },
+          {
+            "id": "bc777e59-e51f-4ac3-a833-62c3663cc36c",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 0,
+            "saleCents": 1
+          }
+        ],
+        "updatedAt": "2026-11-27T23:40:18.672Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "6eca59ed-f7b0-40c1-bc93-405e79d52638",
+        "code": "COT-2026-ACB0634D",
+        "client": "Cliente API QA",
+        "title": "PDF privado",
+        "phone": "",
+        "description": "",
+        "status": "Emitida",
+        "items": [
+          {
+            "id": "edbaed7b-c80e-4d26-bb89-8cbdc06dc9b6",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": 25,
+            "saleCents": 50
+          }
+        ],
+        "updatedAt": "2026-11-27T23:40:18.668Z",
+        "revision": 1,
+        "synced": true
+      },
+      {
+        "id": "34fe3966-2a5d-4f3c-b559-ba6840a63314",
+        "code": "COT-2026-178834EA",
+        "client": "Cliente QA",
+        "title": "Trabajo A",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [],
+        "updatedAt": "2026-11-27T23:40:18.667Z",
+        "revision": 1,
+        "synced": true
+      }
+    ]
+  }
+}

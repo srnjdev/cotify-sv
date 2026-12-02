@@ -1,0 +1,28 @@
+{
+  "quotes": [
+    {
+      "id": "69f655f5-74d0-4604-9fcb-008f7fdd2ffe",
+      "code": "COT-2026-561F8179",
+      "client": "Cliente QA",
+      "title": "Trabajo Offline",
+      "phone": "",
+      "description": "",
+      "status": "Emitida",
+      "items": [
+        {
+          "id": "67887099-ab21-4ddb-bf0d-8afed3436ba3",
+          "name": "Cable Offline",
+          "kind": "material",
+          "quantity": 2,
+          "unit": "ud",
+          "costCents": 1200,
+          "saleCents": 1500
+        }
+      ],
+      "updatedAt": "2026-11-28T01:20:21.047Z",
+      "revision": 1,
+      "synced": true
+    }
+  ],
+  "records": 1
+}

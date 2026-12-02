@@ -1,0 +1,38 @@
+{
+  "method": "POST",
+  "path": "/sync",
+  "request": {
+    "changes": [
+      {
+        "id": "9df4b100-6dfc-44f6-b5be-d69d090845b6",
+        "code": "",
+        "client": "Cliente API QA",
+        "title": "TC-028",
+        "phone": "",
+        "description": "",
+        "status": "Borrador",
+        "items": [
+          {
+            "id": "d2ed2807-ffd1-41dd-8f1c-9b94e7f4be04",
+            "name": "Insumo QA",
+            "kind": "material",
+            "quantity": 1,
+            "unit": "ud",
+            "costCents": -1,
+            "saleCents": -1
+          }
+        ],
+        "updatedAt": "2026-11-27T23:40:18.706323Z",
+        "revision": 0
+      }
+    ]
+  },
+  "http": 400,
+  "response": {
+    "error": "Revisa los datos ingresados.",
+    "details": [
+      "Too small: expected number to be >=0",
+      "Too small: expected number to be >=0"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "method": "Python Decimal ROUND_HALF_UP independiente del dominio TypeScript de la app",
+  "toleranceCents": 0,
+  "rows": [
+    {
+      "quantity": "0.57",
+      "cost": "0.14",
+      "sale": "0.29",
+      "profit": "0.15"
+    },
+    {
+      "quantity": "0.58",
+      "cost": "0.15",
+      "sale": "0.29",
+      "profit": "0.14"
+    },
+    {
+      "quantity": "0.59",
+      "cost": "0.15",
+      "sale": "0.30",
+      "profit": "0.15"
+    }
+  ],
+  "twoLineCost": "0.30",
+  "E1": {
+    "materialCost": "49.00",
+    "materialSale": "69.00",
+    "laborSale": "120.00",
+    "profit": "140.00",
+    "total": "189.00"
+  },
+  "laborCost40": {
+    "profit": "100.00",
+    "total": "189.00"
+  }
+}
