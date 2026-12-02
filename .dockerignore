@@ -1,0 +1,16 @@
+node_modules
+mobile
+entregables
+data
+backups
+.local-backups
+output
+.env
+.env.*
+.git
+.gitignore
+Dockerfile
+.dockerignore
+deploy
+*.sqlite
+*.apk

@@ -1,0 +1,10 @@
+{
+  "AWSEBDockerrunVersion": "1",
+  "Image": {
+    "Name": "151298016838.dkr.ecr.us-east-2.amazonaws.com/cotify-sv:latest",
+    "Update": "true"
+  },
+  "Ports": [
+    { "ContainerPort": 3001 }
+  ]
+}
