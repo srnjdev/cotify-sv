@@ -17,3 +17,21 @@ backups/
 !.env.example
 *.tsbuildinfo
 .kotlin/
+
+# Credenciales efímeras de ejecución QA
+entregables/entregable-2/suite/ejecucion/sesion.local.json
+**/__pycache__/
+
+# Artefactos empaquetados y builds (no son código fuente)
+entregables/paquetes/
+*.apk
+*.zip
+*.pem
+
+# Diagnósticos temporales del generador de hojas de cálculo
+*.inspect.ndjson
+
+# Informes públicos del entregable (excepción a output/)
+!entregables/entregable-2/analisis/output/
+!entregables/entregable-2/analisis/output/pdf/
+!entregables/entregable-2/analisis/output/pdf/*.pdf
