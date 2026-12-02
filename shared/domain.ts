@@ -20,6 +20,7 @@ export interface Quote {
   updatedAt: string;
   revision: number;
   synced?: boolean;
+  deleted?: boolean;
 }
 export interface User {
   id: string;

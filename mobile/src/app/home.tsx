@@ -10,7 +10,7 @@ export default function Home() {
   const pending = s.quotes.some((q) => !q.synced);
   const month = new Date().toISOString().slice(0, 7);
   const issued = s.quotes.filter(
-    (q) => q.status === "Emitida" && q.updatedAt.startsWith(month),
+    (q) => !q.deleted && q.status === "Emitida" && q.updatedAt.startsWith(month),
   );
   const amounts = issued.reduce(
     (a, q) => {
@@ -23,9 +23,9 @@ export default function Home() {
     },
     { cost: 0, profit: 0, final: 0 },
   );
-  const recent = [...s.quotes].sort((a, b) =>
-    b.updatedAt.localeCompare(a.updatedAt),
-  )[0];
+  const recent = s.quotes
+    .filter((q) => !q.deleted)
+    .sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))[0];
   return (
     <Shell tab="Inicio">
       <Header

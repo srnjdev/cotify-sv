@@ -145,7 +145,9 @@ export function createApp(c: Config) {
         .all(id) as { body: string }[]
     ).map((r) => JSON.parse(r.body) as Quote);
   app.get("/quotes", (_req, res) =>
-    res.json({ quotes: list(res.locals.user.id) }),
+    res.json({
+      quotes: list(res.locals.user.id).filter((q) => !q.deleted),
+    }),
   );
   app.post("/sync", (req, res) => {
     const changes = z.array(quoteSchema).max(100).parse(req.body.changes);
@@ -169,6 +171,7 @@ export function createApp(c: Config) {
               description: x.description,
               status: x.status,
               items: x.items,
+              deleted: !!x.deleted,
             });
           if (comparable(prev) === comparable(q)) {
             accepted.push(prev);
@@ -209,7 +212,7 @@ export function createApp(c: Config) {
     const now = new Date();
     const previous = new Date(now.getFullYear(), now.getMonth() - 1, 1);
     const quotes = list(res.locals.user.id).filter(
-      (q) => q.status === "Emitida",
+      (q) => q.status === "Emitida" && !q.deleted,
     );
     const sum = (rows: Quote[]) =>
       rows.reduce(
@@ -242,6 +245,8 @@ export function createApp(c: Config) {
     if (!row)
       return res.status(404).json({ error: "Cotización no encontrada." });
     const q = JSON.parse(row.body) as Quote;
+    if (q.deleted)
+      return res.status(404).json({ error: "Cotización no encontrada." });
     if (q.status !== "Emitida")
       return res
         .status(409)

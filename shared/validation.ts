@@ -33,6 +33,7 @@ export const quoteSchema = z
     items: z.array(itemSchema).max(200),
     updatedAt: z.iso.datetime(),
     revision: z.number().int().min(0),
+    deleted: z.boolean().optional(),
   })
   .refine((q) => q.status !== "Emitida" || q.items.length > 0, {
     message: "Agrega al menos un ítem antes de emitir.",

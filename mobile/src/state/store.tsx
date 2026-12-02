@@ -273,6 +273,36 @@ function useStoreValue() {
     await writeQueue.current;
     return updated;
   };
+  const removeQuote = useCallback(
+    (id: string) => {
+      const q = quotesRef.current.find((x) => x.id === id);
+      if (!q) return;
+      const rest = quotesRef.current.filter((x) => x.id !== id);
+      const clearDraft = () => {
+        if (draftRef.current?.id === id) {
+          draftRef.current = null;
+          setDraft(null);
+        }
+      };
+      if (q.revision === 0) {
+        // Borrador que nunca se sincronizó: se descarta solo localmente.
+        clearDraft();
+        commit(rest);
+      } else {
+        // Marcar como eliminada y propagar la eliminación al servidor.
+        const tombstone: Quote = {
+          ...q,
+          deleted: true,
+          updatedAt: new Date().toISOString(),
+          synced: false,
+        };
+        clearDraft();
+        commit([tombstone, ...rest]);
+        void sync();
+      }
+    },
+    [commit, sync],
+  );
   return {
     session,
     ready,
@@ -289,6 +319,7 @@ function useStoreValue() {
     startNew,
     updateDraft,
     save,
+    removeQuote,
   };
 }
 const Context = createContext<ReturnType<typeof useStoreValue> | null>(null);

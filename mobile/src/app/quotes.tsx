@@ -11,6 +11,7 @@ export default function Quotes() {
     [search, setSearch] = useState("");
   const rows = s.quotes.filter(
     (q) =>
+      !q.deleted &&
       (filter === "Todas" ||
         q.status === (filter === "Borradores" ? "Borrador" : "Emitida")) &&
       `${q.client} ${q.title}`

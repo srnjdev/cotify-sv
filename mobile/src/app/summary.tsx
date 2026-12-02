@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { View } from "react-native";
+import { View, Alert } from "react-native";
 import { router } from "expo-router";
 import {
   Shell,
@@ -84,6 +84,24 @@ export default function Summary() {
       setBusy(false);
     }
   }
+  function remove() {
+    if (!q) return;
+    Alert.alert(
+      "Eliminar cotización",
+      "Se eliminará de este dispositivo y del servidor. Esta acción no se puede deshacer.",
+      [
+        { text: "Cancelar", style: "cancel" },
+        {
+          text: "Eliminar",
+          style: "destructive",
+          onPress: () => {
+            s.removeQuote(q.id);
+            router.replace("/quotes");
+          },
+        },
+      ],
+    );
+  }
   return (
     <Shell tab="Nueva">
       <Header
@@ -141,6 +159,11 @@ export default function Summary() {
         onPress={() => void generate()}
         busy={busy}
         style={{ marginTop: 28 }}
+      />
+      <Button
+        title="Eliminar cotización"
+        onPress={() => remove()}
+        style={{ marginTop: 14, backgroundColor: "#C0392B" }}
       />
     </Shell>
   );

@@ -6,7 +6,7 @@ import { useStore } from "../state/store";
 export default function Profile() {
   const s = useStore(),
     u = s.session?.user;
-  const pending = s.quotes.filter((q) => !q.synced).length;
+  const pending = s.quotes.filter((q) => !q.synced && !q.deleted).length;
   return (
     <Shell tab="Perfil">
       <Header title="Mi perfil" subtitle="Configuración de cuenta y datos" />

@@ -6,7 +6,7 @@ import { EmptyState } from "../components/EmptyState";
 import { useStore } from "../state/store";
 export default function Offline() {
   const s = useStore(),
-    pending = s.quotes.filter((q) => !q.synced);
+    pending = s.quotes.filter((q) => !q.synced && !q.deleted);
   return (
     <Shell tab="Cotizaciones">
       <Header
