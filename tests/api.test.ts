@@ -1,10 +1,43 @@
-import { test } from "node:test";
+import { test, type TestContext } from "node:test";
 import assert from "node:assert/strict";
 import type { AddressInfo } from "node:net";
 import { createApp } from "../server/app.ts";
 import { createPdfApp } from "../pdf-service/app.ts";
 import { openDatabase } from "../server/db.ts";
 import { exampleItems } from "../shared/domain.ts";
+
+async function startApi(t: TestContext) {
+  const db = openDatabase(":memory:");
+  const pdf = createPdfApp("test-pdf-secret").listen(0, "127.0.0.1");
+  await new Promise<void>((r) => pdf.once("listening", r));
+  const pdfUrl = `http://127.0.0.1:${(pdf.address() as AddressInfo).port}`;
+  const server = createApp({
+    db,
+    jwtSecret: "test-secret-".repeat(5),
+    pdfSecret: "test-pdf-secret",
+    pdfUrl,
+    corsOrigin: "http://localhost:8081",
+  }).listen(0, "127.0.0.1");
+  await new Promise<void>((r) => server.once("listening", r));
+  const base = `http://127.0.0.1:${(server.address() as AddressInfo).port}`;
+  t.after(() => {
+    server.close();
+    pdf.close();
+    db.close();
+  });
+  return base;
+}
+
+function api(base: string, path: string, token?: string, body?: unknown) {
+  return fetch(base + path, {
+    method: body === undefined ? "GET" : "POST",
+    headers: {
+      "Content-Type": "application/json",
+      ...(token ? { Authorization: `Bearer ${token}` } : {}),
+    },
+    ...(body === undefined ? {} : { body: JSON.stringify(body) }),
+  });
+}
 test("complete API flow: auth, isolation, sync, conflicts, PDF, password revocation", async (t) => {
   const db = openDatabase(":memory:");
   const pdf = createPdfApp("test-pdf-secret").listen(0, "127.0.0.1");
@@ -138,4 +171,157 @@ test("complete API flow: auth, isolation, sync, conflicts, PDF, password revocat
     ).status,
     200,
   );
+});
+
+test("auth endpoints: validation errors, profile, logout and health", async (t) => {
+  const base = await startApi(t);
+  assert.deepEqual(await (await fetch(base + "/health")).json(), {
+    status: "ok",
+    service: "cotify-api",
+  });
+  assert.equal(
+    (
+      await api(base, "/auth/register", undefined, {
+        name: "Sergio",
+        email: "no-es-un-correo",
+        password: "Segura123!",
+      })
+    ).status,
+    400,
+  );
+  assert.equal(
+    (
+      await api(base, "/auth/register", undefined, {
+        name: "Sergio",
+        email: "sergio@test.sv",
+        password: "corta",
+      })
+    ).status,
+    400,
+  );
+  const badJson = await fetch(base + "/auth/login", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: "{bad",
+  });
+  assert.equal(badJson.status, 400);
+  assert.equal((await badJson.json()).error, "JSON inválido.");
+  const a = await (
+    await api(base, "/auth/register", undefined, {
+      name: "  Sergio  ",
+      email: "Sergio@Test.SV",
+      password: "Segura123!",
+    })
+  ).json();
+  const me = await (await api(base, "/auth/me", a.token)).json();
+  assert.equal(me.email, "sergio@test.sv");
+  assert.equal(me.name, "Sergio");
+  assert.deepEqual(await (await api(base, "/dashboard", a.token)).json(), {
+    cost: 0,
+    profit: 0,
+    final: 0,
+    growth: null,
+  });
+  await api(base, "/auth/logout", a.token, {});
+  assert.equal((await api(base, "/auth/me", a.token)).status, 401);
+});
+
+test("quote lifecycle: independent IDs, emit before PDF, sync limit", async (t) => {
+  const base = await startApi(t);
+  const reg = await (
+    await api(base, "/auth/register", undefined, {
+      name: "Sergio",
+      email: "sergio@test.sv",
+      password: "Segura123!",
+    })
+  ).json();
+  const draft = {
+    id: "q-a",
+    code: "",
+    client: "María",
+    title: "Instalación",
+    phone: "",
+    description: "",
+    status: "Borrador",
+    items: exampleItems,
+    updatedAt: new Date().toISOString(),
+    revision: 0,
+  };
+  const first = await (
+    await api(base, "/sync", reg.token, { changes: [draft] })
+  ).json();
+  assert.equal(first.accepted.length, 1);
+  assert.match(first.accepted[0].code, /^COT-/);
+  const second = await (
+    await api(base, "/sync", reg.token, {
+      changes: [{ ...draft, id: "q-b" }],
+    })
+  ).json();
+  assert.notEqual(second.accepted[0].code, first.accepted[0].code);
+  const list = await (await api(base, "/quotes", reg.token)).json();
+  assert.equal(list.quotes.length, 2);
+  // PDF before emitting is rejected.
+  assert.equal((await api(base, "/quotes/q-a/pdf", reg.token)).status, 409);
+  // Emit and download.
+  const emitted = await (
+    await api(base, "/sync", reg.token, {
+      changes: [{ ...draft, status: "Emitida", revision: 1 }],
+    })
+  ).json();
+  assert.equal(emitted.accepted.length, 1);
+  const pdf = await api(base, "/quotes/q-a/pdf", reg.token);
+  assert.equal(pdf.status, 200);
+  assert.equal(pdf.headers.get("content-type"), "application/pdf");
+  // Over 100 changes in a single request is rejected.
+  const many = Array.from({ length: 101 }, (_, i) => ({
+    ...draft,
+    id: `bulk-${i}`,
+  }));
+  assert.equal(
+    (await api(base, "/sync", reg.token, { changes: many })).status,
+    400,
+  );
+});
+
+test("deleting a quote tombstones it across list, dashboard and PDF", async (t) => {
+  const base = await startApi(t);
+  const a = await (
+    await api(base, "/auth/register", undefined, {
+      name: "Sergio",
+      email: "del@test.sv",
+      password: "Segura123!",
+    })
+  ).json();
+  const quote = {
+    id: "del-1",
+    code: "",
+    client: "Cliente",
+    title: "A eliminar",
+    phone: "",
+    description: "",
+    status: "Emitida",
+    items: exampleItems,
+    updatedAt: new Date().toISOString(),
+    revision: 0,
+  };
+  const created = await (
+    await api(base, "/sync", a.token, { changes: [quote] })
+  ).json();
+  assert.equal(created.accepted.length, 1);
+  assert.equal(created.accepted[0].revision, 1);
+  // Borrado por tombstone.
+  const del = await (
+    await api(base, "/sync", a.token, {
+      changes: [{ ...created.accepted[0], deleted: true }],
+    })
+  ).json();
+  assert.equal(del.accepted.length, 1);
+  assert.equal(del.accepted[0].deleted, true);
+  // Ya no aparece en listado ni dashboard.
+  const list = await (await api(base, "/quotes", a.token)).json();
+  assert.equal(list.quotes.length, 0);
+  const dash = await (await api(base, "/dashboard", a.token)).json();
+  assert.equal(dash.final, 0);
+  // El PDF de una cotización eliminada devuelve 404.
+  assert.equal((await api(base, "/quotes/del-1/pdf", a.token)).status, 404);
 });

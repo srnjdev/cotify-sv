@@ -1,6 +1,14 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { exampleItems, totals, type Quote } from "../shared/domain.ts";
+import {
+  exampleItems,
+  totals,
+  money,
+  lineTotal,
+  itemFinancials,
+  normalizeQuote,
+  type Quote,
+} from "../shared/domain.ts";
 import { mergeSync } from "../shared/sync.ts";
 const quote: Quote = {
   id: "one",
@@ -118,4 +126,110 @@ test("edits made during a pull retain their base revision to detect remote confl
   assert.equal(result[0].title, local.title);
   assert.equal(result[0].revision, 1);
   assert.equal(result[0].synced, false);
+});
+
+test("lineTotal rejects non-integer cents, negative quantity, and unsafe overflow", () => {
+  assert.throws(() => lineTotal(1.5, 1), RangeError);
+  assert.throws(() => lineTotal(100, -1), RangeError);
+  assert.throws(() => lineTotal(Number.MAX_SAFE_INTEGER, 2), RangeError);
+  assert.equal(lineTotal(100, 1e3), 100000);
+  assert.equal(lineTotal(-50, 2), -100);
+});
+
+test("item financials report a null margin at zero cost and a loss when sale is below cost", () => {
+  const service = itemFinancials({ ...exampleItems[2], costCents: 0 });
+  assert.equal(service.percent, null);
+  assert.equal(service.profit, service.sale);
+  const loss = itemFinancials({
+    ...exampleItems[0],
+    costCents: 200,
+    saleCents: 100,
+  });
+  assert.equal(loss.profit, -2000);
+  assert.equal(loss.percent, -50);
+});
+
+test("money formats cents as USD", () => {
+  assert.equal(money(18900), "$189.00");
+  assert.equal(money(0), "$0.00");
+  assert.equal(money(5), "$0.05");
+});
+
+test("empty items yield zero totals", () =>
+  assert.deepEqual(totals([]), {
+    cost: 0,
+    sale: 0,
+    work: 0,
+    laborCost: 0,
+    materialProfit: 0,
+    profit: 0,
+    final: 0,
+  }));
+
+test("normalizeQuote trims phone and description as well as names", () => {
+  const n = normalizeQuote({
+    ...quote,
+    phone: " +503 7000 0000 ",
+    description: " Nota ",
+  });
+  assert.equal(n.phone, "+503 7000 0000");
+  assert.equal(n.description, "Nota");
+});
+
+test("remote-only quotes from another device are preserved as synced", () => {
+  const remote = { ...quote, revision: 2, synced: true };
+  const merged = mergeSync([], [], [remote], [], () => "copy");
+  assert.equal(merged.length, 1);
+  assert.equal(merged[0].id, "one");
+  assert.equal(merged[0].synced, true);
+  assert.equal(merged[0].revision, 2);
+});
+
+test("a locally synced quote absent remotely is retained", () => {
+  const local = { ...quote, synced: true, revision: 1 };
+  const merged = mergeSync([local], [], [], [], () => "copy");
+  assert.equal(merged.length, 1);
+  assert.equal(merged[0].id, "one");
+  assert.equal(merged[0].synced, true);
+});
+
+test("a clean resend matching its snapshot keeps the server copy", () => {
+  const remote = { ...quote, revision: 1, synced: true };
+  const merged = mergeSync([quote], [quote], [remote], [], () => "copy");
+  assert.equal(merged.length, 1);
+  assert.equal(merged[0].revision, 1);
+  assert.equal(merged[0].synced, true);
+});
+
+test("a remote tombstone removes a synced local copy (delete propagates)", () => {
+  const remote = { ...quote, deleted: true, revision: 2, synced: true };
+  const local = { ...quote, synced: true, revision: 1 };
+  const merged = mergeSync([local], [], [remote], [], () => "copy");
+  assert.equal(merged.length, 1);
+  assert.equal(merged[0].deleted, true);
+  assert.equal(merged[0].synced, true);
+});
+
+test("a local deletion is retained until the server confirms it", () => {
+  const tombstone = { ...quote, deleted: true, synced: false };
+  const merged = mergeSync([tombstone], [tombstone], [], [], () => "copy");
+  assert.equal(merged.length, 1);
+  assert.equal(merged[0].deleted, true);
+  assert.equal(merged[0].synced, false);
+});
+
+test("a deletion is confirmed when the server returns the tombstone", () => {
+  const localTombstone = { ...quote, deleted: true, synced: false };
+  const remoteTombstone = { ...quote, deleted: true, revision: 2, synced: true };
+  const merged = mergeSync(
+    [localTombstone],
+    [localTombstone],
+    [remoteTombstone],
+    [],
+    () => "copy",
+  );
+  assert.equal(merged.length, 1);
+  assert.equal(merged[0].deleted, true);
+  assert.equal(merged[0].synced, true);
+  assert.equal(merged[0].revision, 2);
 });
