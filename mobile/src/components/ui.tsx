@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import Feather from "@expo/vector-icons/Feather";
 import {
   View,
@@ -139,8 +139,10 @@ export function LinkText({
 export function Field({
   label,
   style,
+  secureTextEntry,
   ...props
 }: TextInputProps & { label: string; style?: ViewStyle }) {
+  const [show, setShow] = useState(false);
   return (
     <View style={style}>
       <T
@@ -151,22 +153,51 @@ export function Field({
       >
         {label}
       </T>
-      <TextInput
-        accessibilityLabel={label}
-        placeholderTextColor={C.muted}
-        {...props}
-        style={{
-          height: 48,
-          borderRadius: 12,
-          backgroundColor: "white",
-          paddingHorizontal: 14,
-          paddingVertical: 0,
-          fontFamily: "Inter_400Regular",
-          fontSize: 14,
-          color: C.ink,
-          includeFontPadding: false,
-        }}
-      />
+      <View>
+        <TextInput
+          accessibilityLabel={label}
+          placeholderTextColor={C.muted}
+          secureTextEntry={secureTextEntry && !show}
+          {...props}
+          style={{
+            height: 48,
+            borderRadius: 12,
+            backgroundColor: "white",
+            paddingHorizontal: 14,
+            paddingRight: secureTextEntry ? 46 : 14,
+            paddingVertical: 0,
+            fontFamily: "Inter_400Regular",
+            fontSize: 14,
+            color: C.ink,
+            includeFontPadding: false,
+          }}
+        />
+        {secureTextEntry && (
+          <Pressable
+            accessibilityRole="button"
+            accessibilityLabel={
+              show ? "Ocultar contraseña" : "Mostrar contraseña"
+            }
+            hitSlop={8}
+            onPress={() => setShow((v) => !v)}
+            style={{
+              position: "absolute",
+              right: 0,
+              top: 0,
+              height: 48,
+              width: 46,
+              alignItems: "center",
+              justifyContent: "center",
+            }}
+          >
+            <Feather
+              name={show ? "eye-off" : "eye"}
+              size={20}
+              color={C.muted}
+            />
+          </Pressable>
+        )}
+      </View>
     </View>
   );
 }
@@ -341,7 +372,7 @@ export function Shell({
           <View style={{ height: top, backgroundColor: "white" }} />
         )}
         <KeyboardAvoidingView
-          behavior={Platform.OS === "ios" ? "padding" : undefined}
+          behavior={Platform.OS === "ios" ? "padding" : "height"}
           style={{ flex: 1 }}
         >
           <ScrollView
