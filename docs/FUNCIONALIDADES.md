@@ -72,4 +72,4 @@ La API identifica al usuario mediante JWT y consulta las cotizaciones usando su 
 
 Cambiar la contraseña o cerrar sesión revoca los tokens de esa cuenta en el servidor. La comunicación HTTP está habilitada para esta entrega local. La base de datos actual conserva la cuenta personal y las cuentas de prueba de sesiones anteriores; una instalación limpia no recibe esos registros por defecto.
 
-Los límites de entrada y payload se detallan en [API](API.md). No hay recuperación por correo, eliminación completa de cotizaciones, roles administrativos ni despliegue cloud en esta versión.
+Los límites de entrada y payload se detallan en [API](API.md). Las cotizaciones se pueden eliminar desde **Revisar cotización** (se descarta el borrador local si nunca se sincronizó, o se marca como eliminada y se propaga al servidor). No hay recuperación por correo, roles administrativos ni despliegue cloud en esta versión.

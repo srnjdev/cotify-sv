@@ -1,83 +1,112 @@
 # Cotify SV
 
-**Versión 1.0.0 · Entrega funcional local · 27 de noviembre de 2026**
+**Versión 1.1.0 · 1 de diciembre de 2026**
 
-Aplicación móvil para técnicos de soporte y mantenimiento: permite preparar cotizaciones, calcular costos y ganancias, trabajar sin conexión y generar documentos PDF comerciales. Implementada con **React Native 0.88.1, Expo SDK 58 y TypeScript**. Android es la plataforma compilada y revisada; la versión web facilita la revisión en el equipo.
+Aplicación móvil para técnicos de soporte y mantenimiento: presupuesta trabajos con cálculo exacto de costos y márgenes, trabaja sin conexión y genera cotizaciones PDF comerciales. Implementada con **React Native 0.88.1, Expo SDK 58 y TypeScript**. Android es la plataforma compilada; la vista web facilita la revisión en el equipo.
 
-El alcance aceptado actualmente es **funcionamiento local**, con la API y el servicio PDF ejecutándose en la computadora. No requiere cloud para esta etapa.
+**Backend en AWS** (Elastic Beanstalk + Docker): API REST + microservicio PDF + SQLite. La app usa HTTP por ahora; el HTTPS público queda pendiente de un dominio.
 
-## Documentación
+---
 
-| Documento                                     | Contenido                                                                                 |
-| --------------------------------------------- | ----------------------------------------------------------------------------------------- |
-| [Instalación y arranque](docs/INSTALACION.md) | Requisitos, instalación limpia, emulador, teléfono físico, builds y solución de problemas |
-| [Versiones](docs/VERSIONES.md)                | Versiones exactas de las dependencias y del entorno de referencia                         |
-| [Funcionalidades](docs/FUNCIONALIDADES.md)    | Pantallas, recorridos, cálculos, estados y límites actuales                               |
-| [Arquitectura](docs/ARQUITECTURA.md)          | Estructura del código, datos, autenticación, caché y sincronización                       |
-| [API](docs/API.md)                            | Endpoints, modelos, ejemplos y errores                                                    |
-| [Operación y respaldos](docs/OPERACION.md)    | Configuración, persistencia, guardado y recuperación del entorno                          |
-| [Guía de testing](docs/TESTING.md)            | Comandos existentes, evidencias previas y casos para la próxima sesión                    |
-| [Historial de cambios](CHANGELOG.md)          | Estado y mejoras incluidas en la versión local                                            |
+## Cómo levantar el proyecto
 
-## Arranque rápido
+### 1. Requisitos
 
-Desde la raíz del proyecto, con **Node.js 24+ y npm**:
+- **Node.js 24+** y **npm**.
+- Para Android: **Android SDK** y un emulador o dispositivo.
+- (Opcional) **Docker**, solo para contenedorizar el backend.
+
+### 2. Instalar dependencias
 
 ```sh
 npm ci
 npm --prefix mobile ci
+```
+
+### 3. Levantar el backend local (API 3001 + PDF 3002)
+
+```sh
 npm run dev
 ```
 
-Este último comando mantiene la API en **3001** y el servicio PDF en **3002**. Si no existe `.env`, lo crea con secretos aleatorios. No crea cuentas ni trabajos de ejemplo por defecto.
+Si no existe `.env`, lo crea con secretos aleatorios (`JWT_SECRET`, `PDF_SERVICE_SECRET`).
 
-En una segunda terminal, para Android en macOS:
+### 4. Levantar la app
 
 ```sh
+# Android (emulador o dispositivo)
 export ANDROID_HOME="$HOME/Library/Android/sdk"
 export JAVA_HOME="$(/usr/libexec/java_home -v 21)"
 npm run android
-```
 
-Para la vista web:
-
-```sh
+# O la vista web (http://localhost:8081)
 npm run web
 ```
 
-Abrir [Cotify local](http://localhost:8081). Usar un solo servidor Metro en el puerto 8081. Si ya está activo para Android, puede abrirse la vista web desde ese servidor.
+### 5. Apuntar la app al backend
 
-La **build Android local de tipo release** que quedó instalada lleva el JavaScript incorporado y no necesita Metro. Sí necesita los servicios locales para autenticación, sincronización y generación de PDF. Su reproducción está explicada en [Instalación](docs/INSTALACION.md#build-android-local-sin-metro).
+- **Local (por defecto):** Android usa `http://10.0.2.2:3001`; web usa `http://localhost:3001`.
+- **AWS:** crea `mobile/.env.production` con:
+  ```sh
+  EXPO_PUBLIC_API_URL=http://cotify-env.eba-cbxpzzgd.us-east-2.elasticbeanstalk.com
+  ```
+  y recompila el APK (`npm run android` con la variable definida).
+
+### 6. Despliegue en AWS
+
+Guía completa por secciones en [`deploy/DESPLIEGUE-AWS.md`](deploy/DESPLIEGUE-AWS.md). Resumen:
+
+```sh
+# Construir y subir la imagen (x86_64 para las instancias de EB)
+docker buildx build --platform linux/amd64 --provenance=false --push \
+  -t 151298016838.dkr.ecr.us-east-2.amazonaws.com/cotify-sv:latest .
+
+# Desplegar en Elastic Beanstalk
+cd deploy/eb && eb deploy
+```
+
+---
 
 ## Funcionalidades principales
 
-- Registro, acceso, sesión persistida, cambio de contraseña y cierre de sesión.
-- Historial separado por usuario, búsqueda y filtros.
-- Cotización con cliente, descripción, insumos y mano de obra.
+- Registro, acceso, sesión persistida, cambio de contraseña y cierre de sesión (con **ojito** para ver/ocultar la contraseña).
+- Historial separado por usuario, búsqueda y filtros por estado.
+- Cotización con cliente, descripción, insumos y mano de obra: **CRUD completo** (crear, leer, editar y eliminar).
 - Cantidades fraccionarias, costo y venta unitarios, ganancia individual y porcentaje editable sobre costo.
 - Dashboard y resumen calculados con datos reales.
-- Guardado automático, continuidad offline y sincronización con revisiones y conservación de conflictos.
+- Guardado automático, continuidad offline y sincronización por revisiones con conservación de conflictos.
 - PDF comercial, descarga en el dispositivo y selector nativo para compartir.
-- Estados vacíos, ícono de aplicación, splash y menú inferior con íconos.
+- Estados vacíos, ícono, splash y menú inferior; el teclado no tapa los campos en Android.
 
-## Cuenta de trabajo
+## Documentación
 
-En la base local de este equipo se creó `rj23001@ues.edu.sv` sin cotizaciones. La contraseña inicial se entregó en el chat y no se guarda en la documentación ni en el código. Puede cambiarse desde **Perfil → Seguridad y contraseña**.
+| Documento | Contenido |
+| --- | --- |
+| [Instalación y arranque](docs/INSTALACION.md) | Requisitos, emulador, teléfono físico, builds |
+| [Funcionalidades](docs/FUNCIONALIDADES.md) | Pantallas, recorridos, cálculos, límites |
+| [Arquitectura](docs/ARQUITECTURA.md) | Código, datos, autenticación, caché y sync |
+| [API](docs/API.md) | Endpoints, modelos y errores |
+| [Despliegue AWS](deploy/DESPLIEGUE-AWS.md) | Guía por secciones (ECR, EB, EFS, HTTPS) |
+| [Guion de presentación](docs/GUION-PRESENTACION.md) | Demo de 3–5 min por criterio |
+| [Historial de cambios](CHANGELOG.md) | Estado y mejoras |
 
-Una instalación con base de datos nueva no incluye esta cuenta automáticamente: se registra desde la app o se recupera mediante un respaldo local autorizado. Las pruebas de interfaz usan cuentas independientes.
-
-## Guardar y retomar
+## Pruebas
 
 ```sh
-npm run backup:local
+npm test                         # suite de dominio + API (27 pruebas)
+npm run typecheck                # tipos del servidor y shared
+npm --prefix mobile run typecheck
+npm --prefix mobile run lint
 ```
 
-Crea un respaldo privado en `backups/` con la base SQLite consistente, los archivos de entorno existentes y el APK local si está disponible. El código y la documentación se conservan mediante Git; los datos, secretos, dependencias y archivos generados quedan excluidos. Ver [Operación](docs/OPERACION.md).
+El **Entregable 2** (testing) registra **50/50 casos aprobados** con evidencia en [`entregables/entregable-2/`](entregables/entregable-2/).
 
-Los comandos de pruebas están documentados en [Testing](docs/TESTING.md). La próxima ronda formal de testing queda pendiente; la preparación de esta documentación no la da por ejecutada.
+## Seguridad y secretos
 
-## Referencia visual y límites
+- Los secretos van en `.env` (no versionado). La `.env.example` muestra las claves necesarias.
+- La secret key de AWS **no está** en el repositorio.
+- Cifrado de contraseñas con bcrypt y autenticación por JWT.
 
-Diseño base: [Cotify SV en Figma](https://www.figma.com/design/yza4cbfxCFLs9l2TYKANbE/Cotify-SV?node-id=0-1). Se conservaron los colores, Inter y la distribución móvil, incorporando las mejoras funcionales solicitadas. Los datos financieros y los estados reflejan información real; no se reproducen los importes ficticios del mockup.
+## Notas de alcance
 
-La primera autenticación y la generación de PDF necesitan conexión con los servicios locales. El trabajo guardado y los PDF descargados permanecen disponibles offline. La sincronización funciona con la app activa y al regresar a ella. Cloud, HTTPS público, recuperación por correo e iOS compilado quedan fuera de la entrega local actual.
+Cloud funcionando (AWS). **HTTPS público**, recuperación por correo e iOS compilado quedan pendientes. La sincronización requiere la app activa o al volver a primer plano.

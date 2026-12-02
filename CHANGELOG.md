@@ -1,5 +1,15 @@
 # Historial de cambios
 
+## 1.1.0 — 2026-12-01 — Eliminación de cotizaciones, despliegue AWS y ajustes de UX
+
+- Nuevo botón **Eliminar cotización** en Revisar cotización, con confirmación.
+- Borrado por *tombstone* compatible con la sincronización por revisiones: se propaga al servidor y entre dispositivos, es idempotente y no resucita la cotización.
+- El listado, dashboard, offline, perfil y PDF excluyen las cotizaciones eliminadas; el PDF de una eliminada devuelve 404.
+- Pruebas nuevas de tombstone en `mergeSync` y del flujo de borrado en la API.
+- Despliegue en **AWS Elastic Beanstalk** (`Dockerfile`, `deploy/`): API + microservicio PDF + SQLite en la nube; la app apunta a AWS vía `EXPO_PUBLIC_API_URL`.
+- UX: en Android el teclado ya no tapa los campos (`KeyboardAvoidingView` con `behavior="height"`).
+- UX: ojito para mostrar/ocultar la contraseña en acceso, registro y cambio de contraseña.
+
 ## 1.0.0 — 2026-11-27 — Punto de guardado local
 
 ### Aplicación
